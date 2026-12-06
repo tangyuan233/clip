@@ -1,10 +1,9 @@
 ---
 title: "Control the ideas, not the code"
-date: 2026-09-05T23:39:05
-published: 2026-09-05T23:39:05
 source: "https://antirez.com/news/169"
-hostname: "antirez.com"
 author: "antirez"
+published: 2026-09-05T23:39:05
+created: 2026-09-05T23:39:05
 ---
 [antirez](https://antirez.com/user/antirez) 54 days ago. 310171 views.
 ```

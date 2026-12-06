@@ -1,14 +1,11 @@
 ---
 title: "What I've Learned from Users"
-date: "2025-01-13T23:50:23+08:00"
-updated: "2025-01-13T23:50:23+08:00"
-tags:
 source: "https://paulgraham.com/users.html"
-hostname: "paulgraham.com"
 author: "Paul Graham"
-original_title: "What I've Learned from Users"
+published: 2025-01-13T23:50:23
+created: 2025-01-13T23:50:23
 ---
-![What I've Learned from Users](https://s.turbifycdn.com/aah/paulgraham/what-i-ve-learned-from-users-4.gif)September 2022
+![[file-gif-20261206165305448.gif|What I've Learned from Users]]September 2022
 
 I recently told applicants to Y Combinator that the best advice I could give for getting in, per word, was
 

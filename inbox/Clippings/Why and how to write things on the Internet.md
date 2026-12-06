@@ -1,10 +1,8 @@
 ---
 title: "Why and how to write things on the Internet"
-date: 2026-10-27T22:44:21
-published: 2022-12-29T00:00:00
 source: "https://www.benkuhn.net/writing/"
-hostname: "benkuhn.net"
-author:
+published: 2022-12-29T00:00:00
+created: 2026-10-27T22:44:21
 ---
 Recently I noticed that most existing “why you should write a blog” articles ([e.g.](https://sites.google.com/site/steveyegge2/you-should-write-blogs)) have at least one of two shortcomings, according to me:
 

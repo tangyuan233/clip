@@ -2,7 +2,6 @@ author:: David Perell
 source:: [The Story of Singapore - David Perell](https://perell.com/essay/story-of-singapore/)
 clipped:: [[2022-10-11]]
 
-#source/clippings
 
 Singapore has leaped from third-world to first in just 53 years.
 

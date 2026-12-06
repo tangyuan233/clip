@@ -1,12 +1,8 @@
 ---
 title: "The Atlantic | July 1982 | Living With a Computer | Fallows"
-date: "2025-01-27T20:16:10+08:00"
-updated: "1982-07-27T20:16:10+08:00"
-tags:
 source: "https://www.theatlantic.com/past/docs/issues/82jul/fallows.htm?ref=pt.plus"
-hostname: "theatlantic.com"
-author:
-original_title: "The Atlantic | July 1982 | Living With a Computer | Fallows"
+published: 1982-07-27T20:16:10
+created: 2025-01-27T20:16:10
 ---
 [More](https://www.theatlantic.com/tech/) on science & technology from *The Atlantic Monthly.*
 

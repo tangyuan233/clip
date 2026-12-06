@@ -1,12 +1,9 @@
 ---
 title: "Pure Independence"
-date: "2025-03-14T21:42:52+08:00"
-updated: "2025-02-28T05:14:00+08:00"
-tags:
 source: "https://collabfund.com/blog/pure-independence/"
-hostname:
 author: "Morgan Housel"
-original_title: "Pure Independence"
+published: 2025-02-28T05:14:00
+created: 2025-03-14T21:42:52
 ---
 A simple formula for a pretty nice life is independence plus purpose.
 

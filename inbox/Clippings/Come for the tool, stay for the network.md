@@ -1,12 +1,9 @@
 ---
 title: "Come for the tool, stay for the network"
-date: "2025-01-27T20:09:31+08:00"
-updated: "2015-01-31T20:09:31+08:00"
-tags:
 source: "https://cdixon.org/2015/01/31/come-for-the-tool-stay-for-the-network?ref=pt.plus"
-hostname: "cdixon.org"
 author: "@cdixon"
-original_title: "Come for the tool, stay for the network"
+published: 2015-01-31T20:09:31
+created: 2025-01-27T20:09:31
 ---
 2015-01-31
 

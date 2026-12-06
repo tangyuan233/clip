@@ -1,16 +1,13 @@
 ---
 title: "How to MCP - The Complete Guide to Understanding Model Context Protocol and Building Remote Servers | Simplescraper"
-date: "2025-09-18T22:06:41+08:00"
-updated: "2025-09-18T22:06:41+08:00"
-tags:
 source: "https://simplescraper.io/blog/how-to-mcp"
-hostname: "simplescraper.io"
 author: "​"
-original_title: "How to MCP - The Complete Guide to Understanding Model Context Protocol and Building Remote Servers | Simplescraper"
+published: 2025-09-18T22:06:41
+created: 2025-09-18T22:06:41
 ---
 ## How to MCP: The Complete Guide to Understanding Model Context Protocol and Building Remote Servers
 
-![Blog cover](https://simplescraper.io/blog/thinker.webp)
+![[file-webp-20261206165302676.webp|Blog cover]]
 
 ## Introduction
 
@@ -372,7 +369,7 @@ The most recent evolution in the MCP specification supports fully remote MCP ser
 - AI clients connect directly without local configuration or proxies
 - Authentication happens through standard OAuth 2.1 web flows
 
-![image-20250522074207242](https://simplescraper.io/blog/assets/how-to-mcp.DHLvpd8e.png)
+![[file-png-20261206165302685.png|image-20250522074207242]]
 
 *Image showing Claude's Integration UI*
 

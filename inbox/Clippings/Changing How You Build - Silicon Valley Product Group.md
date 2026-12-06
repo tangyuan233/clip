@@ -2,7 +2,6 @@ author:: Jon Moore
 source:: [Changing How You Build - Silicon Valley Product Group](https://www.svpg.com/changing-how-you-build/)
 clipped:: [[2022-09-23]]
 
-#source/clippings
 
 Product Development Process September 16, 2022
 

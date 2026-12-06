@@ -2,7 +2,6 @@ author:: akosner
 source:: [Generative AI: A Creative New World](https://www.sequoiacap.com/article/generative-ai-a-creative-new-world/?ref=Platform+Thinking+%2B-newsletter)
 clipped:: [[2022-10-20]]
 
-#source/clippings
 
 ![](https://www.sequoiacap.com/wp-content/uploads/sites/6/2022/09/robots-1-1960.jpg)
 

@@ -1,12 +1,9 @@
 ---
 title: "How to think clearly | Psyche Guides"
-date: "2025-01-20T21:59:14+08:00"
-updated: "2021-06-09T18:00:00+08:00"
-tags:
 source: "https://psyche.co/guides/how-to-think-clearly-to-improve-understanding-and-communication"
-hostname: "psyche.co"
 author: "Tom Chatfield"
-original_title: "How to think clearly | Psyche Guides"
+published: 2021-06-09T18:00:00
+created: 2025-01-20T21:59:14
 ---
 Listen to this Guide.  请听这个指南。
 

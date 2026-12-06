@@ -1,12 +1,9 @@
 ---
 title: "Opinion | Peter Thiel and the Antichrist"
-date: "2025-09-07T01:01:00+08:00"
-updated: "2025-06-26T17:04:31+08:00"
-tags:
 source: "https://www.nytimes.com/2025/06/26/opinion/peter-thiel-antichrist-ross-douthat.html"
-hostname: "nytimes.com"
 author: "By Ross Douthat"
-original_title: "Opinion | Peter Thiel and the Antichrist"
+published: 2025-06-26T17:04:31
+created: 2025-09-07T01:01:00
 ---
 Video Peter Thiel and the Antichrist
 
@@ -470,7 +467,7 @@ And the Christian view is anti-Calvinist. God is not behind history. God is not 
 
 **Thiel:** Thank you.
 
-![A photo of the podcast guest, Peter Thiel — a man with short dark hair and wearing a T-shirt — reproduced in only the colors white and dark blue.](https://static01.nyt.com/images/2025/06/26/opinion/26rosspod-thiel/26rosspod-thiel-mobileMasterAt3x.jpg?quality=75&auto=webp&disable=upscale&width=1800)
+![[file-jpg-20261206165304060.jpg|A photo of the podcast guest, Peter Thiel — a man with short dark hair and wearing a T-shirt — reproduced in only the colors white and dark blue.]]
 
 Credit... The New York Times
 

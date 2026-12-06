@@ -3,7 +3,6 @@ source:: [How to kickstart and scale a consumer business](https://www.lennysnews
 clipped:: [[2022-09-20]]
 todo:: true
 
-#source/clippings
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition** ✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Subscribe today to get each and every issue.*
 

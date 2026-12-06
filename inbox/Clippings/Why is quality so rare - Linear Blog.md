@@ -1,16 +1,13 @@
 ---
 title: "Why is quality so rare? - Linear Blog"
-date: "2025-07-09T18:42:42+08:00"
-updated: "2025-05-28T01:45:53+08:00"
-tags:
 source: "https://linear.app/blog/why-is-quality-so-rare"
-hostname: "linear.app"
 author: "@linear"
-original_title: "Why is quality so rare? - Linear Blog"
+published: 2025-05-28T01:45:53
+created: 2025-07-09T18:42:42
 ---
 ## Why is quality so rare?
 
-![Illustration](https://webassets.linear.app/images/ornj730p/production/a0f844d321b85bc611d7e122dd195c0b9ca3d686-1176x640.png?q=95&auto=format&dpr=2)
+![[file-avif-20261206165305532.avif|Illustration]]
 
 Karri Saarinen ·
 
@@ -48,7 +45,7 @@ The interesting thing is that this cycle keeps happening in the same way with ea
 
 You see this common cycle play out. Craft exists naturally at the beginning. Then technology comes along and makes it easier or quicker to create things, and so we’re pulled away from craftsmanship. But then we start to miss it (in our work and the products we buy) and in response we seek quality, which causes a revival of craft.
 
-![The cycle of craft: Craft leads to new technology which enables us to build faster which leads to a phase where we forget the craft followed by a phase where we start longing for craft again](https://webassets.linear.app/images/ornj730p/production/ae30f88a9d189ddc6b77471a898ae8535fdeebdf-1176x880.png?q=95&auto=format&dpr=2)
+![[file-png-20261206165305548.png|The cycle of craft: Craft leads to new technology which enables us to build faster which leads to a phase where we forget the craft followed by a phase where we start longing for craft again]]
 
 The cycle of craft: Craft leads to new technology which enables us to build faster which leads to a phase where we forget the craft followed by a phase where we start longing for craft again
 
@@ -103,7 +100,7 @@ When I talk about quality, I don’t just mean product quality. I mean the whole
 
 I've learned that building quality requires three elements working together: The belief that quality matters fundamentally, the skill and taste to recognize it, and the willingness to care deeply about the user’s experience.
 
-![A venn diagram with three circles: Belief, care, and craft. Quality happens at the intersection of these three circles.](https://webassets.linear.app/images/ornj730p/production/ef0577ec7d0ae8e8979799c3362cb9329dbfcff5-1210x880.png?q=95&auto=format&dpr=2)
+![[file-avif-20261206165305557.avif|A venn diagram with three circles: Belief, care, and craft. Quality happens at the intersection of these three circles.]]
 
 A venn diagram with three circles: Belief, care, and craft. Quality happens at the intersection of these three circles.
 

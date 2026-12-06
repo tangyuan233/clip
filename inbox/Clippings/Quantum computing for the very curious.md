@@ -1,12 +1,9 @@
 ---
 title: "Quantum computing for the very curious"
-date: "2025-01-25T22:37:47+08:00"
-updated: "2025-01-25T22:37:47+08:00"
-tags:
 source: "https://quantum.country/qcvc"
-hostname: "quantum.country"
 author: "Andy Matuschak"
-original_title: "Quantum computing for the very curious"
+published: 2025-01-25T22:37:47
+created: 2025-01-25T22:37:47
 ---
 If humanity ever makes contact with alien intelligences, will those aliens possess computers? In science fiction, alien computers are commonplace. If that's correct, it means there is some way aliens can discover computers independently of humans. After all, we’d be very surprised if aliens had independently invented Coca-Cola or Pokémon or the Harry Potter books. If aliens have computers, it’s because computers are the answer to a question that naturally occurs to both human and alien civilizations.
 
@@ -70,7 +67,7 @@ $$
 $$
 s. For me, I feel this most strongly when playing video games. I’ll be enjoying playing a game, when I’ll suddenly be hit by a realization of the astounding complexity behind the imaginary world visible on my screen:
 
-![](https://quantum.country/assets/0AD_EgyptianPyramids.jpg)
+![[file-jpg-20261206165304119.jpg]]
 
 [Source](https://play0ad.com/media/screenshots/nggallery/page/1)Copyright Wildfire Games, used under a [Creative Commons Attribution-Share Alike 3.0 license](https://trac.wildfiregames.com/browser/ps/trunk/LICENSE.txt)..
 
@@ -343,7 +340,7 @@ With that said, it’s different from those forms too. Many people consume games
 
 How can you get the most out of reading in this new mnemonic medium? The ideal is to do an initial read, followed by a few short review sessions over the coming weeks (prompted by our notifications) to help you internalize the ideas. Then (optionally) a followup read, where you can more deeply understand the material. And finally, some sessions of followup review to ensure you remember for the long term:
 
-![](https://quantum.country/assets/new_type_of_reading.svg)
+![[file-svg-20261206165304130.svg]]
 
 As you work through this process, we’ll track your overall progress toward completion (meaning: most questions reliably committed to memory), and each time you review we’ll show you that progress.
 
@@ -363,7 +360,7 @@ $$
 $$
  are just two possible states for a qubit. Many more states are possible, and those extra states endow qubits with capabilities not available to ordinary classical bits. In general, remember, a quantum state is a two-dimensional vector. Here’s an example, with a graphical illustration emphasizing the vector nature of the state:
 
-![](https://quantum.country/assets/cbs.png)
+![[file-png-20261206165304138.png]]
 
 In this example, the state 
 $$
@@ -511,7 +508,7 @@ $$
 $$
  as orthonormal vectors, as I drew them earlier,
 
-![](https://quantum.country/assets/cbs_redux.png)
+![[file-png-20261206165304141.png]]
 
 then the normalization constraint is the requirement that the length of the state is equal to 
 $$
@@ -580,7 +577,7 @@ $$
 $$
  can be indicated by the presence or absence of a hole at some location in a punch card. And so a single punch card can be used to store hundreds or thousands of bits:
 
-![](https://quantum.country/assets/punchcard.jpg)
+![[file-jpg-20261206165304149.jpg]]
 
 Source: [Gwern](https://commons.wikimedia.org/wiki/File:Blue-punch-card-front.png) (2006).
 
@@ -764,7 +761,7 @@ X
 $$
  gate as follows:
 
-![](https://quantum.country/assets/X_gate.png)
+![[file-png-20261206165304155.png]]
 
 The line from left to right is what’s called a *quantum wire*. A quantum wire represents a single qubit. The term “wire” and the way it’s drawn looks like the qubit is moving through space. But it's often helpful to instead think of left-to-right as representing the passage of time. So the initial segment of wire is just the passage of time, with nothing happening to the qubit. Then the 
 $$
@@ -774,7 +771,7 @@ $$
 
 Sometimes we’ll put the input and output states explicitly in the quantum circuit, so we have something like:
 
-![](https://quantum.country/assets/X_gate_decorated.png)
+![[file-png-20261206165304163.png]]
 
 So that’s the quantum circuit representation of the 
 $$
@@ -858,7 +855,7 @@ $$
 
 We’ve now seen a simple quantum circuit and quantum logic gate. But it’s not quite the simplest possible quantum circuit. The simplest possible quantum circuit does nothing at all. That is, it’s a single quantum wire:
 
-![](https://quantum.country/assets/identity_circuit.png)
+![[file-png-20261206165304173.png]]
 
 This circuit is just a single qubit being preserved in time. To be more explicit, if some arbitrary quantum state 
 $$
@@ -874,7 +871,7 @@ $$
 $$
  to denote an arbitrary quantum state):
 
-![](https://quantum.country/assets/identity_circuit_labelled.png)
+![[file-png-20261206165304185.png]]
 
 Mathematically, this circuit is trivial. But physically it’s far from trivial. In many physical systems, the quantum wire is actually one of the hardest quantum computations to implement!
 
@@ -900,7 +897,7 @@ X
 $$
  gates in a row:
 
-![](https://quantum.country/assets/double_X_gate.png)
+![[file-png-20261206165304190.png]]
 
 It’s worth pausing for a moment, and trying to guess what this circuit does to the input state. It’s worth doing this even if you usually find this kind of guessing frustrating. Even when you get stuck, building up strategies for dealing with stuckness is part of learning any difficult subject. So take a minute or so now.
 
@@ -932,7 +929,7 @@ $$
 
 So the net effect is to recover the original quantum state, no matter what that state was. In other words, this circuit is equivalent to a quantum wire:
 
-![](https://quantum.country/assets/double_X_gate_identity.png)
+![[file-png-20261206165304198.png]]
 
 A second way of seeing this is based on the matrix representation we found earlier for the 
 $$
@@ -1064,7 +1061,7 @@ H
 $$
 :
 
-![](https://quantum.country/assets/H_gate.png)
+![[file-png-20261206165304202.png]]
 
 Just like the 
 $$
@@ -1128,13 +1125,13 @@ We don’t (quite) have enough background to give precise answers to these quest
 
 Imagine you are living in North Africa, thousands of years in the past, and decide for some reason that you want to get over to the Iberian peninsula. If you don’t yet have boats or some other reliable method of moving across large bodies of water, you need to go all the way across Africa, past the Arabian peninsula, up and around through Europe, back to the Iberian peninsula:
 
-![](https://quantum.country/assets/Africa_Europe_by_land.jpg)
+![[file-jpg-20261206165304212.jpg]]
 
 Original photo source: Reto Stöckli, [NASA Earth Observatory](https://visibleearth.nasa.gov/view.php?id=73884) (2004).
 
 Suppose, however, that you invent a new device, the boat, which expands the range of locations you can traverse. Then you can take a much more direct route over to the Iberian peninsula, greatly cutting down the time required:
 
-![](https://quantum.country/assets/Africa_Europe_by_sea.jpg)
+![[file-jpg-20261206165304224.jpg]]
 
 What the Hadamard and similar gates do is expand the range of operations that it’s possible for a computer to perform. That expansion makes it possible for the computer to take shortcuts, as the computer “moves” in a way that’s not possible in a conventional classical computer. And, we hope, that may enable us to solve some computational problems faster.
 
@@ -1146,7 +1143,7 @@ We’ll see explicit examples in subsequent essays.
 
 To get more familiar with the Hadamard gate, let’s analyze a simple circuit:
 
-![](https://quantum.country/assets/H_H_circuit.png)
+![[file-png-20261206165304237.png]]
 
 What’s this circuit do?
 
@@ -1270,7 +1267,7 @@ $$
 $$
  states are left unchanged by this quantum circuit, and the net effect of the circuit is exactly the same as a quantum wire:
 
-![](https://quantum.country/assets/H_H_identity.png)
+![[file-png-20261206165304241.png]]
 
 There’s an alternate way of seeing this, which I’ll sketch out without working through in detail. It’s to note that if we input an arbitrary quantum state 
 $$
@@ -1404,7 +1401,7 @@ $$
 
 **Exercise:** Consider the quantum circuit:
 
-![](https://quantum.country/assets/H_X_circuit.png)
+![[file-png-20261206165304245.png]]
 
 Explain why the output from this circuit is 
 $$
@@ -1604,7 +1601,7 @@ I’ve been talking about measurement in the computational basis. In fact, there
 
 It’s useful to have a way of denoting measurements in the quantum circuit model. Here’s a simple example:
 
-![](https://quantum.country/assets/X_H_measure.png)
+![[file-png-20261206165304248.png]]
 
 It’s a single-qubit quantum circuit, with input the state 
 $$
@@ -1698,7 +1695,7 @@ $$
 $$
 . So we can’t distinguish the states directly using a computational basis measurement. But suppose instead we put the state into the following circuit:
 
-![](https://quantum.country/assets/distinguish.png)
+![[file-png-20261206165304251.png]]
 
 Show that if the state 
 $$
@@ -2760,7 +2757,7 @@ We’ve developed most of the ideas needed to do universal quantum computing. We
 
 An example of such a gate is the controlled-NOT (or CNOT) gate. In the quantum circuit language we have two wires, representing two qubits, and the following notation to represent the CNOT gate:
 
-![](https://quantum.country/assets/cnot.png)
+![[file-png-20261206165304260.png]]
 
 The wire with the small, filled dot on it (the top wire, in this example) is called the *control* qubit, for reasons which will become clear in a moment. And the wire with the larger, unfilled circle on it is called the *target* qubit.
 
@@ -2888,7 +2885,7 @@ $$
 $$
 , and so on. Here’s a CNOT with the second qubit as the control qubit and the third qubit as the target:
 
-![](https://quantum.country/assets/cnot23.png)
+![[file-png-20261206165304265.png]]
 
 What goes on? Well, we can write out what happens on an arbitrary computational basis state, 
 $$
@@ -2934,7 +2931,7 @@ $$
 $$
  computational basis state, we apply a Hadamard gate to the first qubit, and then do a CNOT:
 
-![](https://quantum.country/assets/generate_entanglement.png)
+![[file-png-20261206165304273.png]]
 
 Recall that for a single qubit the Hadamard gate takes 
 $$
@@ -3074,7 +3071,7 @@ $$
 $$
  state. The following circuit identity holds:
 
-![](https://quantum.country/assets/cnot_backwards.png)
+![[file-png-20261206165304277.png]]
 
 That is, if we put 
 $$
@@ -3106,7 +3103,7 @@ Let’s return to the question we began with: is there a single computing device
 
 In a general quantum computation, you start out with many qubits – I’ll draw four here, but in general it might be many more (or less). You apply quantum gates of various kinds, in particular, single-qubit gates and CNOT gates. And at the end of the circuit you read out the result by measuring in the computational basis. Here’s what it all looks like:
 
-![](https://quantum.country/assets/general_circuit.png)
+![[file-png-20261206165304287.png]]
 
 I haven’t labeled the single-qubit gates explicitly, but they might be various things – Hadamard gates, NOT gates, rotations, and perhaps others. Note also that while the computation starts in the computational basis state 
 $$
@@ -3222,11 +3219,11 @@ $$
 
 Now we know what a quantum computer is, what are they good for? Earlier, I suggested quantum computers expand the range of operations available when computing. This is similar to the way boats expand the range of ways we can traverse space, so instead of having to get from point A to point B by land,
 
-![](https://quantum.country/assets/Africa_Europe_by_land.jpg)
+![[file-jpg-20261206165304293.jpg]]
 
 we can take a shortcut greatly cutting down the time required:
 
-![](https://quantum.country/assets/Africa_Europe_by_sea.jpg)
+![[file-jpg-20261206165304298.jpg]]
 
 In order for the analogous story to hold for quantum computers, they need to be at least as capable as classical computers. Fortunately, it’s possible to convert any classical circuit into a quantum circuit. This requires some care. The obvious thing to do is to imagine that your classical circuit is expressed in terms of some standard universal set – say, the AND and NOT gates – and then to convert those gates into equivalent quantum gates.
 
@@ -3286,7 +3283,7 @@ z
 $$
 . If both controls qubits are set, then the target is flipped. Otherwise, the target is left alone:
 
-![](https://quantum.country/assets/toffoli.png)
+![[file-png-20261206165304301.png]]
 
 If the target starts out as 
 $$
@@ -3320,7 +3317,7 @@ $$
 
 A wrinkle in all this is that the Toffoli gate isn’t in our standard set of basic quantum gates. However, it’s possible to build the Toffoli gate up out of CNOT and single-qubit unitary gates. One way of doing the breakdown is shown below:
 
-![](https://quantum.country/assets/toffoli_circuit.png)
+![[file-png-20261206165304308.png]]
 
 There are various slick ways of “explaining” why this circuit works, but I’ll let you in on a secret: much of the earliest work on this was done by pure brute force, people simply trying lots and lots of different ways of implementing the Toffoli gate (sometimes, using a computer to assist in doing the search). Frankly, I wouldn’t worry too much about why this circuit works, just take it for granted that it does. You can look it up if you ever need to, or dig down into why. Needing to know the circuit details actually isn’t all that common, so I wouldn’t suggest memorizing it – not until you have a good reason.
 
@@ -3464,7 +3461,7 @@ The existence of universal computers is easy to take for granted. But there’s 
 
 So there’s a very strange loop here. It’s that the laws of physics determine what kind of computations can be done. And yet the kind of computations which can be done seem to be powerful enough to describe the laws of physics. And that description can then be used to (efficiently!) simulate any physical system:
 
-![](https://quantum.country/assets/strange_loop.png)
+![[file-png-20261206165304312.png]]
 
 The top part of the loop is almost tautological. The bottom half of the loop is extraordinary. There’s no *a priori* reason the laws of physics should enable the existence of machines which can simulate physical systems. You might argue on anthropic grounds – we humans are here in the universe, and doing physics pretty successfully, so conditioned on that, it must be true. But that’s not a very satisfactory explanation of why. It remains a mystery. Einstein was right: the fact that the world is comprehensible at all is a miracle.
 

@@ -1,12 +1,9 @@
 ---
 title: "A fail-proof trick to get your brain into the flow every morning, according to psychologists"
-date: "2025-01-24T23:35:06+08:00"
-updated: "2023-06-12T17:30:00+08:00"
-tags:
 source: "https://www.fastcompany.com/90907757/train-brain-into-flow"
-hostname: "fastcompany.com"
 author: "Amantha Imber, Amantha Imber"
-original_title: "A fail-proof trick to get your brain into the flow every morning, according to psychologists"
+published: 2023-06-12T17:30:00
+created: 2025-01-24T23:35:06
 ---
 Some days, it can feel really hard to start work, especially work that requires deep, focused thinking. I had many moments while writing my latest book where I had a daily writing target to achieve but would instead sit staring at a flashing cursor for 20 minutes before something useful came out of my brain (although on some mornings, “useful” might be overstating things). All I wanted on these days was to get into flow and write, but my brain had other ideas.
 
@@ -16,7 +13,7 @@ While trying to find a new groove for her work having started a family, she disc
 
 > “A really easy trick I learned is: if you’re in flow the day before, don’t finish that paragraph. Get halfway through the paragraph, and then stop. Write the next sentence the following day because it makes it really easy to pick up. Days where you’ve completed something, and you’re starting again, they’re harder because you’re starting the engine from scratch.”
 
-![Compass Newsletter logo](https://www.fastcompany.com/_public/fc-icon.svg)
+![[file-svg-20261206165301974.svg|Compass Newsletter logo]]
 
 Subscribe to the Compass newsletter.Fast Company's trending stories delivered to you daily
 
@@ -28,7 +25,7 @@ Google CMO Lorraine Twohill shares how the company uses AI to innovate.
 
 0 seconds of 3 minutes, 50 seconds
 
-![Expand icon](https://www.fastcompany.com/_next/image?url=%2F_public%2Fexpand-icon_2x.webp&w=32&q=75)
+![[file-jpg-20261206165301982.jpg|Expand icon]]
 
 Organizational psychologist and Wharton professor Adam Grant uses a similar strategy. He refers to it as parking on a downhill slope, given the ease that this act brings to getting back into flow the following day.
 

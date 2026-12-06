@@ -1,12 +1,9 @@
 ---
 title: "The Relationship Is the Job"
-date: "2025-06-24T21:55:04+08:00"
-updated: "2025-05-26T09:14:00+08:00"
-tags:
 source: "https://www.workingtheorys.com/p/the-job-isnt-just-the-job"
-hostname: "workingtheorys.com"
 author: "Anu Atluru"
-original_title: "The Relationship Is the Job"
+published: 2025-05-26T09:14:00
+created: 2025-06-24T21:55:04
 ---
 ### What remains when we automate most manual labor and cognitive labor?
 
@@ -74,7 +71,7 @@ Life is better with good company. And companies, communities, homes are all bett
 
 **In a world of infinite machines with infinite output, the most irreplaceable work won’t be done by those who replace us, but by those who do it with us.**
 
-![](https://substackcdn.com/image/fetch/$s_!9D86!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ab6b25f-09e1-4112-8abd-5d437e3ce1d2_1280x1173.png)
+![[file-png-20261206165305357.png]]
 
 A timely example — Jobs once called Ive his “spiritual partner at Apple.” Their work was technical and creative. It was also deeply relational.
 

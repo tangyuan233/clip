@@ -1,12 +1,9 @@
 ---
-title: How to Exist
-date: 2026-09-05T22:37:16+08:00
-updated: 2026-07-31T18:32:34+08:00
-tags:
-source: https://www.raptitude.com/2026/07/how-to-exist/
-hostname: raptitude.com
-author: David Cain
-original_title: How to Exist
+title: "How to Exist"
+source: "https://www.raptitude.com/2026/07/how-to-exist/"
+author: "David Cain"
+published: 2026-07-31T10:32:34
+created: 2026-09-05T14:37:16
 ---
 Here’s an experiment for a true daredevil.
 
@@ -29,7 +26,7 @@ This is the strange condition of the human being. It’s allergic to its natural
 
 You might think that you’re free from this problem sometimes, at least in those moments when you get the thing you’re seeking. Say you’re finally eating the cookie-dough ice cream flurry you looked forward to all day. If you pay close attention as you eat it, you’ll notice that you want to move past *this* moment too. Lingering on any one spoonful too long becomes unbearable. There’s a powerful drive to go on to the next one. That’s why you ordered a Large.
 
-![](https://www.raptitude.com/wp-content/uploads/2026/07/icecream.jpg)
+![[file-jpg-20261206165302553.jpg]]
 
 Not a real destination
 
@@ -39,7 +36,7 @@ Notice the powerful urge to sip your drink or fiddle with something when the con
 
 Each year, roughly 100 firefighters are [convicted of arson](https://www.firerescue1.com/arson-investigation/articles/expert-firefighter-arson-a-long-standing-issue-xHXLFAdYVcQPiuPU/) in North America, often on multiple counts. Most often they are young, new firefighters, frustrated by the lack of action.
 
-![](https://www.raptitude.com/wp-content/uploads/2026/07/arson-girl.jpg)
+![[file-jpg-20261206165302602.jpg]]
 
 *Framed*
 
@@ -49,7 +46,7 @@ And hilariously, from a 2014 [study](https://www.science.org/doi/10.1126/science
 
 Even thinking is often a sneaky way of escaping the existence; rumination isn’t so much about trying to solve your problems, as it is about going elsewhere in your mind to escape anxiety and uncertainty. Apparently, electric shocks work even better.
 
-![](https://www.raptitude.com/wp-content/uploads/2026/07/electric-ball.jpg)
+![[file-jpg-20261206165302627.jpg]]
 
 Popular alternative to existence
 
@@ -59,7 +56,7 @@ You can develop the ability to exist a lot more comfortably. You do it by practi
 
 Basically you sit, do nothing, and notice how it feels to do nothing. (It will probably feel subtly weird and unsettled.) You then see if you can completely embrace these feelings, without the usual squirming and looking elsewhere. But you’ll do it only for a few seconds at a time, using your breath as a measuring stick.
 
-![](https://www.raptitude.com/wp-content/uploads/2026/07/sitting-woman.jpg)
+![[file-jpg-20261206165302635.jpg]]
 
 Confronting existential horror
 
@@ -75,7 +72,7 @@ Let it go. Give yourself a moment.
 
 When you’re ready, do it again: embrace the entire experience of one inbreath. Just let the whole experience happen to you – no need to study it, or figure it out. Just embrace the whole bouquet of feelings, for the few seconds it takes. Push away nothing, just for that few seconds of breathing in.
 
-![](https://www.raptitude.com/wp-content/uploads/2026/07/zoeychess.jpg)
+![[file-jpg-20261206165302639.jpg]]
 
 Does not need to practice existing
 
@@ -85,7 +82,7 @@ If you get distracted or frazzled, or you do tense up, that’s okay. Take a few
 
 Repeat this process, one half-breath (an inhale or an exhale) at a time. The half-breath is a small enough span of time that you can usually stay open for the 5-10 seconds it takes. Once you can do it on both an inbreath and an outbreath, see if you can start stringing them together, staying open throughout the whole breathing cycle.
 
-![](https://www.raptitude.com/wp-content/uploads/2026/07/calmserene.jpg)
+![[file-jpg-20261206165302643.jpg]]
 
 You, with some practice
 
@@ -95,7 +92,7 @@ Even after one session of this, you might notice you can relax a little more eas
 
 This is a form of meditation, but I almost want to avoid that word because it makes people get nervous and overcomplicate it. Just think of this practice as existing without fear, for a few seconds at a time. Minimum effective dose is one half-breath.
 
-![](https://www.raptitude.com/wp-content/uploads/2026/07/guy-breathing.jpg)
+![[file-jpg-20261206165302653.jpg]]
 
 Grabbing a few minutes to exist between meetings
 

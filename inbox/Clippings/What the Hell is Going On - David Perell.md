@@ -2,7 +2,6 @@ author:: David Perell
 source:: [What the Hell is Going On? - David Perell](https://perell.com/essay/what-the-hell-is-going-on/?utm_source=convertkit&utm_medium=email&utm_campaign=How%20to%20Maximize%20Serendipity%20-%202249150)
 clipped:: [[2022-09-26]]
 
-#source/clippings
 
 Let’s play a game.
 

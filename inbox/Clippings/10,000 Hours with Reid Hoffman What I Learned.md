@@ -1,14 +1,11 @@
 ---
 title: "10,000 Hours with Reid Hoffman: What I Learned"
-date: "2025-12-20T18:12:36+08:00"
-updated: "2015-01-19T11:30:15+08:00"
-tags:
 source: "https://casnocha.com/reid-hoffman-lessons?utm_source=convertkit&utm_medium=email&utm_campaign=Friday+Finds+%28Travel%2C+Texts%2C+Messi%2C+Machiavelli%29%20-%2011400608"
-hostname: "casnocha.com"
 author: "Ben Casnocha"
-original_title: "10,000 Hours with Reid Hoffman: What I Learned"
+published: 2015-01-19T11:30:15
+created: 2025-12-20T18:12:36
 ---
-![(Credit: Wired magazine feature.)](https://i0.wp.com/casnocha.com/wp-content/uploads/2015/01/reidwired.jpg?w=446&ssl=1)
+![[file-jpg-20261206165300415.jpg|(Credit: Wired magazine feature.)]]
 
 (Credit: Wired magazine. )
 
@@ -150,7 +147,7 @@ This two sided coin idea informs one of Reid’s classic strategy jujitsu moves:
 
 On an individual level: Not a good writer? Be great on camera and with video. You aren’t a fast thinker? Be known as deliberate, careful, detail-oriented. And so on. Here’s a [good post](http://zenhabits.net/attack-your-limitations-turn-your-weaknesses-into-strengths/) on how to re-frame other limitations as strengths.
 
-![Reid and Mark Zuckerberg co-founded an advocacy group focused on immigration reform. There were ups and downs, but a hackathan for DREAMers was a highlight.](https://i0.wp.com/casnocha.com/wp-content/uploads/2015/01/1452455_398094620320458_566272066_n.jpg?resize=650%2C425&ssl=1)
+![[file-jpg-20261206165300503.jpg|Reid and Mark Zuckerberg co-founded an advocacy group focused on immigration reform. There were ups and downs, but a hackathan for DREAMers was a highlight.]]
 
 Reid and Mark Zuckerberg spent a lot of time in 2013/2014 focused on immigration reform. There were ups and downs and the fight for real reform continues, but a highlight was Linkedin hosting a hackathon for “DREAMer” immigrants. They were inspiring.
 
@@ -215,7 +212,7 @@ When Reid, Chris and I brainstormed The Alliance book project, we talked through
 
 When you align around three simple scenarios, as a team, you can calibrate your expectations and investment thesis accordingly.
 
-![group_crop](https://i0.wp.com/casnocha.com/wp-content/uploads/2015/01/group_crop.jpeg?resize=650%2C306&ssl=1)
+![[file-jpg-20261206165300548.jpg|group_crop]]
 
 A group shot with my colleagues who worked for Reid. I have no idea what I’m doing with my fingers.
 

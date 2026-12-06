@@ -2,7 +2,6 @@ author:: The Observer Effect
 source:: [The Observer Effect – Mike Cannon-Brookes](https://www.theobservereffect.org/mikecannonbrookes.html)
 clipped:: [[2022-09-14]]
 
-#source/clippings
 
 Firstly, one of the reasons we all get on so well is because we’re all very similar like that. I can explain where I think that comes from. But for us, VC wasn't an option. This is 2001, 2002. It’s the nuclear winter for tech. The world has just blown up.
 

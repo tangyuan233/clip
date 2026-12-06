@@ -1,12 +1,9 @@
 ---
 title: "Apple Retreats"
-date: "2025-06-24T21:57:20+08:00"
-updated: "2025-06-10T22:01:39+08:00"
-tags:
 source: "https://stratechery.com/2025/apple-retreats/?access_token=eyJhbGciOiJSUzI1NiIsImtpZCI6InN0cmF0ZWNoZXJ5LnBhc3Nwb3J0Lm9ubGluZSIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8yMDI1L2FwcGxlLXJldHJlYXRzLyJdfSwiZXhwIjoxNzUyMTU2NTQ1LCJpYXQiOjE3NDk1NjQ1NDUsImlzcyI6Imh0dHBzOi8vYXBwLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIiwic3ViIjoiMjRlNDZlMjktYjlkMy00YTRmLTgwZmQtOTQ0YTgyYjVmYmNmIiwidXNlIjoiYWNjZXNzIn0.nwKy66s8dmJX_yYpNvhboyPjWk7tk5W4LJ8ygXE_6Guh37niawlZ6vYXHP66a5gptoZpdYjnT_o6BIUXLo8_WtW2OgD2cTBP8RdtENu9fmNlfSkKla9zf6dgHlYRoSEyjCdqa1ohF6T0kdJ224w_Gltqo8f2w3ZHFo7dxJQgNQ1b2PTGtqpymCBPzgXp3FC5N4yNJ_wiCkRDmr5ovm7Rus85rY4jrTuDJUbzPmcUJNx_AMogfKutr6quDpm6vgibW_YYgKS70GShnJ0jf8TdH0nBAPOKBzl-9tUNBaN-XUIlzbdBiknXR9Ig_oMp2obXl9Zsm84W-7MJ7e-9zBoxPg"
-hostname: "stratechery.com"
 author: "An Interview with “Apple in China” Author Patrick McGee"
-original_title: "Apple Retreats"
+published: 2025-06-10T22:01:39
+created: 2025-06-24T21:57:20
 ---
 [Listen to Podcast](https://stratechery.com/2025/apple-retreats/)
 
@@ -70,7 +67,7 @@ Sebastiaan De With, [in a remarkably prescient post](https://www.lux.camera/phys
 > 
 > The interfaces of computers of the future are often surprisingly easy to imagine. We often think of them and feature them in fiction ahead of their existence: our iPhone resembles a modern Star Trek tricorder; many modern AI applications resemble the devices in sci-fi movies like ‘Her’ and (depressingly) Blade Runner 2049. It’s not surprising, then, that concept interfaces from the likes of Microsoft often feature ‘glass fiction’:
 > 
-> ![](https://i0.wp.com/stratechery.com/wp-content/uploads/2025/06/apple-retreats-1.png?resize=1330%2C742&ssl=1)
+> ![[file-png-20261206165301991.png]]
 > 
 > The actual interface is unfortunately not nearly as inspired with such life and behavioral qualities. The reason is simple: not only is the cool living glass of the video way over the top in some places, but few companies can actually dedicate significant effort towards creating a hardware-to-software integrated rendering pipeline to enable such UI innovations…Only Apple could integrate sub pixel antialiasing and never-interrupted animations on a hardware level to enable the Dynamic Island and gestural multi-tasking; only Apple can integrate two operating systems on two chips on Vision Pro so they can composite the dynamic materials of the VisionOS UI. And, perhaps only Apple can push the state of the art to a new interface that brings the glass of your screen to life.
 
@@ -140,7 +137,7 @@ The biggest part of WWDC — and the biggest part of this Article — was about 
 
 Again, I’ll withhold judgment on Liquid Glass until it ships, but there is another Microsoft OS comparison I’ve been thinking about recently: to me last year’s Siri disaster is a lot like Windows 8.
 
-![](https://i0.wp.com/stratechery.com/wp-content/uploads/2025/06/apple-retreats-2.png?resize=683%2C384&ssl=1)
+![[file-png-20261206165301997.png]]
 
 Windows 8 was an attempt to leverage Microsoft’s large PC install base into a competitive position in touch-based devices, and it did not go well: consumers — particularly enterprises — hated the new UI, and [developers weren’t interested in a platform without users](https://stratechery.com/2025/platform-power-is-underrated/). Microsoft was forced to retreat, and eventually came out with Windows 10, which was much more inline with traditional Windows releases.
 

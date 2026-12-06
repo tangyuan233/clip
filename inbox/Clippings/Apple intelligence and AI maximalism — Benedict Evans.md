@@ -1,12 +1,9 @@
 ---
 title: "Apple intelligence and AI maximalism — Benedict Evans"
-date: "2025-01-27T20:11:58+08:00"
-updated: "2024-06-20T23:32:00+08:00"
-tags:
 source: "https://www.ben-evans.com/benedictevans/2024/06/20/apple-intelligence?ref=pt.plus"
-hostname: "ben-evans.com"
 author: "Benedict Evans"
-original_title: "Apple intelligence and AI maximalism — Benedict Evans"
+published: 2024-06-20T23:32:00
+created: 2025-01-27T20:11:58
 ---
 ## Apple intelligence and AI maximalism
 
@@ -26,11 +23,11 @@ Apple is, I think, signalling a view that generative AI, and ChatGPT itself, is 
 
 To begin, then: Apple has built an LLM with no chatbot. Apple has built its own [foundation models](https://machinelearning.apple.com/research/introducing-apple-foundation-models), which (on the benchmarks it published) are comparable to anything else on the market, but there’s nowhere that you can plug a raw prompt directly into the model and get a raw output back - there are always sets of buttons and options shaping what you ask, and that’s presented to the user in different ways for different features. In most of these features, there’s no visible bot at all. You don’t ask a question and get a response: instead, your emails are prioritised, or you press ‘summarise’ and a summary appears. You *can* type a request into Siri (and Siri itself is only one of the many features using Apple’s models), but even then you don’t get raw model output back: you get GUI. The LLM is abstracted away as an API call.
 
-![](https://images.squarespace-cdn.com/content/v1/50363cf324ac8e905e7df861/1718808793277-42LHR1J6BCJHDQF77RSD/mail_highlights__dmvbcj6ub8om_large_2x.png)
+![[file-png-20261206165302009.png]]
 
-![](https://images.squarespace-cdn.com/content/v1/50363cf324ac8e905e7df861/1718808566449-EU9RQ2KVDWQHML6KQEHU/text_assistant__fh1mulzekeem_large_2x.png)
+![[file-png-20261206165302019.png]]
 
-![](https://images.squarespace-cdn.com/content/v1/50363cf324ac8e905e7df861/1718808566692-FL56XT4U1CYAITB1D94Z/siri_personal_knowledge__ftom7cze6y6a_large_2x.png)
+![[file-png-20261206165302026.png]]
 
 This means that Apple’s foundation model won’t suggest putting glue on your pizza, as [Gemini famously did](https://www.theverge.com/2024/5/23/24162896/google-ai-overview-hallucinations-glue-in-pizza), simply because you can’t get it to answer those kinds of open-ended questions at all. Apple is treating this as a technology to enable new classes of features and capabilities, where there is design and product management shaping what the technology does and what the user sees, not as an oracle that you ask for things.
 
@@ -54,11 +51,11 @@ This takes me to a broader point. There’s an old line that everyone in tech is
 
 Commoditisation is often also integration. There was a time when ‘spell check’ was a separate product that you had to buy, for hundreds of dollars, and there were dozens of competing products on the market, but over time it was integrated first into the word processor and then the OS. The same thing happened with the last wave of machine learning - style transfer or image recognition were products for five minutes and then became features. Today ‘summarise this document’ is AI, and you need a cloud LLM that costs $20/month, but tomorrow the OS will do that for free. ‘AI is whatever doesn’t work yet.’
 
-![](https://images.squarespace-cdn.com/content/v1/50363cf324ac8e905e7df861/eef9d641-5cf4-4ff4-a4e0-ccf70099d507/Screenshot+2024-06-17+at+09.28.54.png?format=1500w)
+![[file-png-20261206165302031.png]]
 
 1987: Spell-checkers as stand-alone software. Spellwell was $74, which is $200 adjusted for inflation.
 
-![](https://images.squarespace-cdn.com/content/v1/50363cf324ac8e905e7df861/1bba613e-0e75-42f1-a38c-6cc0f3156978/Screenshot+2024-06-18+at+12.41.37.png)
+![[file-png-20261206165302038.png]]
 
 2024: Summarise and rewrite integrated into the OS
 
@@ -66,7 +63,7 @@ I’m also curious what this means for Nvidia. As I often and carefully note, I 
 
 Finally, all of these are still just theses. None of this worked just 18 months ago, and we don’t have product-market fit yet. Anything up to half of the population of many developed world countries has already tried generative AI, but half of those never tried it twice. That’s great awareness for something so new, but it’s not traction. We don’t know what the product will be, nor the market, nor the science, and everything is still changing really fast. There may be new breakthroughs in agents or error rates that change the use cases entirely.
 
-![](https://images.squarespace-cdn.com/content/v1/50363cf324ac8e905e7df861/4a0db7fc-cf90-4629-bd91-e700e8bf8f33/Screenshot+2024-06-20+at+14.00.01.png?format=1500w)
+![[file-png-20261206165302043.png]]
 
 Meanwhile, incumbents always try to make the new thing a feature. Google and Microsoft have spent the last 18 months spraying LLMs all over their products, and so has every enterprise SaaS company: my old colleague Steven Sinofsky says that ‘every text box on the internet is going to get an LLM’. Apple is doing something slightly different - it’s proposing a single context model for everything you do on your phone, and powering features from that, rather than adding disconnected LLM-powered features at disconnected points across the company. But it’s still trying to make the ‘disruptive’ new tech into a feature, and it’s trying to put ChatGPT into a box, limited to a pretty narrow set of use cases, and interchangeable with Anthropic or Gemini.
 

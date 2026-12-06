@@ -1,14 +1,13 @@
 ---
 title: "What Seven Years at Airbnb Taught Me About Building a Business"
-date: 2026-11-01T01:03:16
-published: 2019-06-14T23:00:48
 source: "https://www.lennysnewsletter.com/p/what-seven-years-at-airbnb-taught"
-hostname: "lennysnewsletter.com"
 author: "Lenny Rachitsky"
+published: 2019-06-14T23:00:48
+created: 2026-11-01T01:03:16
 ---
 [
 
-![](https://substackcdn.com/image/fetch/$s_!yFro!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9433a380-7255-4054-acb7-afae7b3d1165_3103x1813.png)
+![[file-webp-20261206165305473.webp]]
 
 ](https://substackcdn.com/image/fetch/$s_!yFro!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9433a380-7255-4054-acb7-afae7b3d1165_3103x1813.png)
 
@@ -29,7 +28,7 @@ How did Airbnb create a strong culture? Three key ingredients:
 - **Rituals.** Cookie time Tuesdays. New hire tea time. Hosted bar. Human tunnels. Fun facts. Silly but regular rituals create space for employees to strengthen bonds and bring joy to the workplace. Don’t overthink your rituals; experiment and see what sticks.
 [
 
-![](https://substackcdn.com/image/fetch/$s_!ucqX!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F982a7559-8de6-44e9-9866-39a3e62bddee_1599x2133.jpeg)
+![[file-webp-20261206165305481.webp]]
 
 ](https://substackcdn.com/image/fetch/$s_!ucqX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F982a7559-8de6-44e9-9866-39a3e62bddee_1599x2133.jpeg)
 
@@ -71,7 +70,7 @@ A variation of Amazon’s [working backward methodology](https://www.quora.com/W
 
 [
 
-![](https://substackcdn.com/image/fetch/$s_!rLlG!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8a00a863-041a-4056-ad0c-77549bd837ed_2400x1024.jpeg)
+![[file-webp-20261206165305486.webp]]
 
 ](https://substackcdn.com/image/fetch/$s_!rLlG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8a00a863-041a-4056-ad0c-77549bd837ed_2400x1024.jpeg)
 
@@ -98,7 +97,7 @@ There are a number of key ingredients to successful org design:
 - **Be aware that there is no perfect org design.** At Airbnb, I went through almost a dozen reorgs. I’ve never seen a single org plan that addressed every issue and made everyone happy. Make sure you’re addressing the biggest pain points, future-proofing it as much as you can, and then move forward. The plan will have flaws, like overlapping product ownership, two teams with the same key metric, or a team owning far too much. Note the flaws and put systems in place to work around them. Set expectations that the org will change again in the future.
 [
 
-![](https://substackcdn.com/image/fetch/$s_!WMJB!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc47b2390-f57a-4ecb-a110-68ebf1c869aa_1600x1200.jpeg)
+![[file-webp-20261206165305503.webp]]
 
 ](https://substackcdn.com/image/fetch/$s_!WMJB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc47b2390-f57a-4ecb-a110-68ebf1c869aa_1600x1200.jpeg)
 
@@ -145,7 +144,7 @@ Thinking back to what Joe suggested to that one designer many years ago, Airbnb 
 - Focus. Focus. Focus.
 [
 
-![](https://substackcdn.com/image/fetch/$s_!eqk2!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbaa9ad88-399e-4704-a0fc-4b6a9759d413_1600x1200.jpeg)
+![[file-webp-20261206165305510.webp]]
 
 ](https://substackcdn.com/image/fetch/$s_!eqk2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbaa9ad88-399e-4704-a0fc-4b6a9759d413_1600x1200.jpeg)
 

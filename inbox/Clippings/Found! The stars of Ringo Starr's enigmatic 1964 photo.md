@@ -2,7 +2,6 @@ author:: Edna Gundersen
 source:: [Found! The stars of Ringo Starr's enigmatic 1964 photo](https://www.usatoday.com/story/life/music/2013/10/28/teens-in-beatle-ringo-starr-1964-photo-were-new-jersey-high-school-students/3280253/)
 clipped:: [[2022-09-23]]
 
-#source/clippings
 
 ![1964 photo by Ringo Starr, from his 2013 book Photograph.](https://www.gannett-cdn.com/-mm-/f22b892d08afa7c57c5854fe4ebfaf222f76897e/c=0-408-6000-3793/local/-/media/USATODAY/test/2013/10/16/1381972234000-RingoCar.jpg?width=660&height=373&fit=crop&format=pjpg&auto=webp)
 

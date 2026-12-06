@@ -2,7 +2,6 @@ author:: Gwern Branwen
 source:: [Education is not about Learning](https://www.gwern.net/education-is-not-about-learning?utm_source=convertkit&utm_medium=email&utm_campaign=Friday+Finds+%28Practice%2C+Learning%2C+Masculinity%2C+Music%29%20-%209237325)
 clipped:: [[2022-10-21]]
 
-#source/clippings
 
 Examples of low-hanging fruit suggesting the education system does not solely optimize for learning
 

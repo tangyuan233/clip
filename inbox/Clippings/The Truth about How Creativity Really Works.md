@@ -2,7 +2,6 @@ author:: Taylor Pearson
 source:: [The Truth about How Creativity Really Works](https://medium.com/the-mission/the-truth-about-how-creativity-really-works-46623efb6775)
 clipped:: [[2022-11-03]]
 
-#source/clippings
 
 ![](https://miro.medium.com/max/1400/0*XVDOSyrSNFldufmd.JPG)
 

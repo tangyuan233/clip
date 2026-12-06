@@ -1,12 +1,8 @@
 ---
 title: "How to Do Great Work"
-date: "2025-01-25T22:39:54+08:00"
-updated: "2023-07-25T22:39:54+08:00"
-tags:
 source: "https://paulgraham.com/greatwork.html"
-hostname: "paulgraham.com"
-author:
-original_title: "How to Do Great Work"
+published: 2023-07-25T22:39:54
+created: 2025-01-25T22:39:54
 ---
 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it.
 

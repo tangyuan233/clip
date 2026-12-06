@@ -1,12 +1,9 @@
 ---
 title: "How the quantum search algorithm works"
-date: "2025-01-25T22:38:40+08:00"
-updated: "2025-01-25T22:38:40+08:00"
-tags:
 source: "https://quantum.country/search"
-hostname: "quantum.country"
 author: "Andy Matuschak"
-original_title: "How the quantum search algorithm works"
+published: 2025-01-25T22:38:40
+created: 2025-01-25T22:38:40
 ---
 Imagine you’re the star of an action movie about a kidnapping. As part of the story, you come into possession of a secret message, which says where the victim is hidden. Unfortunately, the message is encrypted using a 12-digit secret key, i.e., a string of digits such as 
 $$
@@ -88,7 +85,7 @@ $$
 
 This isn’t quite the same as find-the-minimal-route, but this variation turns out to be a little easier to connect to the quantum search algorithm. Variation noted, here’s what a quantum search algorithm might look like:
 
-![](https://quantum.country/assets2/search_route.png)
+![[file-png-20261206165302397.png]]
 
 The search register contains candidate solutions 
 $$
@@ -228,7 +225,7 @@ $$
 
 I’ve been talking about the problem of searching for short routes in TSP. But there’s little here that has to do with the details of TSP. We can imagine a general quantum search algorithm which works along the same lines:
 
-![](https://quantum.country/assets2/search_broad.png)
+![[file-png-20261206165302420.png]]
 
 Everything is the same, except that we’ve replaced the check-if-short-route step by 
 $$
@@ -388,7 +385,7 @@ x_1 \wedge x_2
 $$
 :
 
-![](https://quantum.country/assets2/toffoli_and.png)
+![[file-png-20261206165302426.png]]
 
 Then we’d use another Toffoli gate to AND the result with 
 $$
@@ -396,7 +393,7 @@ x_3
 $$
 :
 
-![](https://quantum.country/assets2/double_and.png)
+![[file-png-20261206165302432.png]]
 
 So we’ve indeed computed 
 $$
@@ -500,7 +497,7 @@ s(x) = x_1 \wedge x_2 \wedge x_3
 $$
  into the clean form using uncomputation. We just literally follow the steps above, and remember that the inverse of a Toffoli gate is a Toffoli gate:
 
-![](https://quantum.country/assets2/clean_double_and.png)
+![[file-png-20261206165302439.png]]
 
 I’ve written the results of the clean computation as 
 $$
@@ -562,17 +559,17 @@ $$
 
 Let me finish the discussion of clean computation by introducing some extra pieces of quantum circuit notation that will come in handy later. The notation I’ll introduce generalizes the CNOT and Toffoli gates to involve more control qubits. For instance, here’s an example involving three control qubits:
 
-![](https://quantum.country/assets2/c3not.png)
+![[file-png-20261206165302443.png]]
 
 It behaves as you’d expect, NOTting the target qubit when all three control qubits are set, and otherwise leaving it alone. We just saw how to implement this using Toffoli gates and uncomputation:
 
-![](https://quantum.country/assets2/c3not_circuit.png)
+![[file-png-20261206165302448.png]]
 
 If we want to break this down even further, we can use techniques from the [last essay](https://quantum.country/qcvc#Toffoli_synthesis) to break the Toffoli gates into one- and two-qubit quantum gates.
 
 Very similar ideas can be used to synthesize even more complicated controlled gates, e.g. gates controlled by four qubits such as:
 
-![](https://quantum.country/assets2/c4not.png)
+![[file-png-20261206165302451.png]]
 
 In this notation, an open circle on a control qubit means gates are applied conditional on those control qubits being set to 
 $$
@@ -654,7 +651,7 @@ $$
 $$
 ’s at the start:
 
-![](https://quantum.country/assets2/hadamard.png)
+![[file-png-20261206165302457.png]]
 
 Then we’d end up with the quantum state
 
@@ -820,7 +817,7 @@ $$
 $$
  along the way:
 
-![](https://quantum.country/assets2/geometric_hope.png)
+![[file-png-20261206165302466.png]]
 
 Of course, if only we *knew* the identity 
 $$
@@ -854,7 +851,7 @@ $$
 $$
 . It’ll be useful later to have a name for the corresponding angle, so let me draw it here:
 
-![](https://quantum.country/assets2/delta_definition.png)
+![[file-png-20261206165302470.png]]
 
 In particular, observe that the component of 
 $$
@@ -908,7 +905,7 @@ $$
 
 In fact, that turns out to be possible, and I’ll show you in a bit how to do it. For now though let’s just assume we can do it. Here’s what happens:
 
-![](https://quantum.country/assets2/after_reflection.png)
+![[file-png-20261206165302473.png]]
 
 In this diagram, 
 $$
@@ -946,7 +943,7 @@ $$
 $$
 . For now let’s just assume we can. The result is:
 
-![](https://quantum.country/assets2/double_reflection.png)
+![[file-png-20261206165302480.png]]
 
 We can see from the above diagram that we’ve rotated from the original 
 $$
@@ -1028,7 +1025,7 @@ $$
 $$
  on one of the qubits.:
 
-![](https://quantum.country/assets2/after_grover.png)
+![[file-png-20261206165302489.png]]
 
 We can now see what’s going on very clearly: flipping about 
 $$
@@ -1044,7 +1041,7 @@ $$
 $$
  (up to the global phase factor, which can be ignored). Summing up the result in one diagram, and omitting the intermediate states we have:
 
-![](https://quantum.country/assets2/grover_result.png)
+![[file-png-20261206165302500.png]]
 
 This is exciting news! It means we have a way of rotating from the starting state 
 $$
@@ -1268,7 +1265,7 @@ else:
 
 It’s pretty easy to translate this into the quantum circuit model. You simply introduce an extra qubit that’s used as a sort of workspace for the `if` statement (this working qubit is often called an *ancilla* qubit – an unusual word in everyday speech, but easy to remember if you notice that it’s the word root for “ancillary”):
 
-![](https://quantum.country/assets2/basic_phase.png)
+![[file-png-20261206165302504.png]]
 
 This looks different to the pseudocode, but it’s really just the quantum circuit version of the pseudocode. The first controlled gate checks to see whether 
 $$
@@ -1382,7 +1379,7 @@ $$
 $$
 ), and then use the following circuit:
 
-![](https://quantum.country/assets2/improved_phase.png)
+![[file-png-20261206165302506.png]]
 
 Why does this work? If 
 $$
@@ -1424,7 +1421,7 @@ $$
 
 This is a nice trick, which I sometimes call the “phase trick”. I must admit, it seems a little like magic. It’s one of those things that’s easy to verify works, but it’s not so obvious how you would have discovered it in the first place. I don’t actually know the history of the trick (the earliest mention I know is in this [1997 paper](https://arxiv.org/abs/quant-ph/9708016)), but here’s how you might have discovered it. Suppose you’d been working hard on the original circuit I showed, thinking about each element:
 
-![](https://quantum.country/assets2/basic_phase.png)
+![[file-png-20261206165302510.png]]
 
 I don’t necessarily mean you were trying to simplify the circuit, I just mean you were messing around trying to better understand how the circuit works. And then suppose in some other context someone mentioned to you (or you noticed) that 
 $$
@@ -1452,7 +1449,7 @@ $$
 $$
  state. We just use the search black box, in exactly the same style as the circuit just shown above:
 
-![](https://quantum.country/assets2/s_phase.png)
+![[file-png-20261206165302514.png]]
 
 It works for exactly the same reasons as the earlier circuit: the search black box is effectively applying a NOT gate to the ancilla, conditional on 
 $$
@@ -1500,7 +1497,7 @@ $$
 $$
 . Here’s a circuit which does it:
 
-![](https://quantum.country/assets2/e_phase.png)
+![[file-png-20261206165302518.png]]
 
 This circuit works because the product of Hadamard gates both moves 
 $$
@@ -1572,7 +1569,7 @@ $$
 $$
 ):
 
-![](https://quantum.country/assets2/measurement_analysis.png)
+![[file-png-20261206165302523.png]]
 
 Now, the angle 
 $$
@@ -1687,14 +1684,14 @@ $$
 $$
 , using the circuit:
 
-![](https://quantum.country/assets2/s_phase.png)
+![[file-png-20261206165302528.png]]
 - Reflect about the state 
 $$
 |E\rangle
 $$
 , using the circuit:
 
-![](https://quantum.country/assets2/e_phase.png)
+![[file-png-20261206165302538.png]]
 3. Measure to obtain the search solution 
 $$
 s

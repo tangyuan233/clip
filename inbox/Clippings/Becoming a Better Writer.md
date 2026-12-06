@@ -2,7 +2,6 @@ author:: Gergely Orosz
 source:: [Becoming a Better Writer](https://newsletter.pragmaticengineer.com/p/becoming-a-better-writer)
 clipped:: [[2022-09-26]]
 
-#source/clippings
 
 *👋 Hi, this is [Gergely](https://twitter.com/gergelyorosz) with this month’s **free issue** of the Pragmatic Engineer Newsletter. In every issue, I cover challenges at big tech and high-growth startups through the lens of engineering managers and senior engineers.*
 

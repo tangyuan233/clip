@@ -1,12 +1,9 @@
 ---
 title: "What We'll Lose With AI"
-date: "2025-07-09T18:40:51+08:00"
-updated: "2025-07-07T23:00:24+08:00"
-tags:
 source: "https://www.thediff.co/archive/what-well-lose-with-ai/?ref=the-diff-newsletter"
-hostname: "thediff.co"
 author: "Byrne Hobart"
-original_title: "What We'll Lose With AI"
+published: 2025-07-07T23:00:24
+created: 2025-07-09T18:40:51
 ---
 ## Plus! Platforms and Reputation; General-Purpose Technologies; Court Politics; Post-Ozempic Snacking; The Next Phase of Crypto Treasury Strategies
 

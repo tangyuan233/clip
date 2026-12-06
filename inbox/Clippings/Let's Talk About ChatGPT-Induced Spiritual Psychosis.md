@@ -1,12 +1,9 @@
 ---
 title: "Let's Talk About ChatGPT-Induced Spiritual Psychosis"
-date: "2025-06-24T21:53:13+08:00"
-updated: "2025-06-15T05:13:35+08:00"
-tags:
 source: "https://default.blog/p/lets-talk-about-chatgpt-induced-spiritual"
-hostname: "default.blog"
 author: "Katherine Dee"
-original_title: "Let's Talk About ChatGPT-Induced Spiritual Psychosis"
+published: 2025-06-15T05:13:35
+created: 2025-06-24T21:53:13
 ---
 ### yup, still thinking about it
 

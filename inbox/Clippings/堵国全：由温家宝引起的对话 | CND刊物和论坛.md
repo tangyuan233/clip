@@ -2,7 +2,6 @@ author:: 发表于
 source:: [堵国全：由温家宝引起的对话 | CND刊物和论坛](http://hx.cnd.org/2019/03/25/%E5%A0%B5%E5%9B%BD%E5%85%A8%EF%BC%9A%E7%94%B1%E6%B8%A9%E5%AE%B6%E5%AE%9D%E5%BC%95%E8%B5%B7%E7%9A%84%E5%AF%B9%E8%AF%9D/)
 clipped:: [[2022-11-02]]
 
-#source/clippings
 
 **【甲：**我的同事，朋友。**乙：**我。】
 

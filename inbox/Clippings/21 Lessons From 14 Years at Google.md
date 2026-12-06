@@ -1,16 +1,10 @@
 ---
-title: 21 Lessons From 14 Years at Google
-original_title: 21 Lessons From 14 Years at Google
-source: https://addyosmani.com/blog/21-lessons/
-hostname: addyosmani.com
-author:
-  - "[[Addy Osmani]]"
+title: "21 Lessons From 14 Years at Google"
+source: "https://addyosmani.com/blog/21-lessons/"
+author: "Addy Osmani"
 published: 2026-01-03
 created: 2026-01-27
-description: Lessons learned from 14 years of engineering at Google, focusing on what truly matters beyond just writing great code.
-tags:
-  - clippings
-  - unread
+description: "Lessons learned from 14 years of engineering at Google, focusing on what truly matters beyond just writing great code."
 ---
 When I joined Google ~14 years ago, I thought the job was about writing great code. I was partly right. But the longer I’ve stayed, the more I’ve realized that the engineers who thrive aren’t necessarily the best programmers - they’re the ones who’ve figured out how to navigate everything around the code: the people, the politics, the alignment, the ambiguity.
 

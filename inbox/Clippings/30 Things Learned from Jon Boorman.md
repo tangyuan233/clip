@@ -2,7 +2,6 @@ author:: Jon Boorman
 source:: [30 Things Learned from Jon Boorman](https://manigandham.com/post/30-things-learned-jon-boorman)
 clipped:: [[2022-09-19]]
 
-#source/clippings
 
 > Jon Boorman was a great investor and president of Broadsword Capital who passed away in October 2020. He wrote about [the major lessons](https://www.broadswordcapital.com/things-ive-learned-last-30-years/) he learned over his career which unfortunately is no longer online. Reposting here for archiving and as a reminder to myself.
 

@@ -2,7 +2,6 @@ author:: Matthew Ball
 source:: [What China, Marvel, and Avatar Tell Us About the Future of Blockbuster Franchises — MatthewBall.vc](https://www.matthewball.vc/all/china-marvel-and-the-uncertain-future-of-the-global-franchise?ss_source=sscampaigns&ss_campaign_id=632b99adbfbfb806aa04bc6c&ss_email_id=632c455d84e7403686515e25&ss_campaign_name=ESSAY%3A+Lessons+from+China%2C+Marvel%2C+and+Avatar&ss_campaign_sent_date=2022-09-22T11%3A23%3A15Z)
 clipped:: [[2022-09-22]]
 
-#source/clippings
 
 ![midjourney by @wolfejosh](https://images.squarespace-cdn.com/content/v1/5d8e9007bc3d0e18a4c49673/eb120e7b-7f84-4bd7-a18e-6aa2ec4a2ed1/Wolfe.jfif?format=1500w)
 

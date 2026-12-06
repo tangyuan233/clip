@@ -1,12 +1,9 @@
 ---
 title: "Nothing to say"
-date: "2025-02-06T21:35:22+08:00"
-updated: "2025-01-24T09:24:48+08:00"
-tags:
 source: "https://sophia.substack.com/p/nothing-to-say"
-hostname: "sophia.substack.com"
 author: "Sophia Efthimiatou"
-original_title: "Nothing to say"
+published: 2025-01-24T09:24:48
+created: 2025-02-06T21:35:22
 ---
 Somewhere along the way, I decided I have nothing to say. This happened gradually, imperceptibly, much like aging happens. Rather than stem from insecurity, this conviction came from a growing sense of comfort with who I was. Not as “self-love,” a term most often used by people who persistently fail to reach that comfort, but a humbling awareness of self, acquired painfully for the most part.
 

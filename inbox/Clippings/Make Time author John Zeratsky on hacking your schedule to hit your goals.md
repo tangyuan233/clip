@@ -2,7 +2,6 @@ author:: Jory MacKay
 source:: [Make Time author John Zeratsky on hacking your schedule to hit your goals](https://blog.rescuetime.com/make-time-interview/?utm_campaign=%E5%8F%AF%E4%B9%90%E5%91%A8%E6%8A%A5&utm_medium=email&utm_source=Revue%20newsletter)
 clipped:: [[2022-10-25]]
 
-#source/clippings
 
 ![John Zeratsky Make Time author](https://i0.wp.com/blog.rescuetime.com/wp-content/uploads/2018/10/JZ-headshot-retouched.jpg?resize=1000%2C486&ssl=1&is-pending-load=1)
 

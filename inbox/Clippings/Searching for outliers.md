@@ -1,12 +1,9 @@
 ---
 title: "Searching for outliers"
-date: "2025-01-24T23:35:36+08:00"
-updated: "2022-03-20T00:00:00+08:00"
-tags:
 source: "https://www.benkuhn.net/outliers/"
-hostname: "benkuhn.net"
 author: "benkuhn.net"
-original_title: "Searching for outliers"
+published: 2022-03-20T00:00:00
+created: 2025-01-24T23:35:36
 ---
 Shortly after I started blogging, because I was a college student and had nothing better to do, I set a goal to write every week. I started in September 2013 and wrote around 150 posts between then and when I started working at Wave. (At that point I stopped having nothing better to do, so my blogging frequency tanked.)
 
@@ -24,7 +21,7 @@ This type of statistical distribution of outcomes is called *heavy-tailed*, beca
 
 You can most easily see the difference between a heavy-tailed and light-tailed distribution on a plot. Here’s a plot comparing a heavy-tailed and light-tailed distribution with identical means and standard deviations, chosen to be similar to the distribution of household income in the US (median = $60,000; p99 = $600,000):
 
-![](https://www.benkuhn.net/outliers/plot.png)
+![[file-png-20261206165304752.png]]
 
 Figure 1. As the inset shows, extreme outliers are much more probable, relatively speaking, with the heavy-tailed distribution. ([code](https://www.benkuhn.net/outliers/plot.html))
 

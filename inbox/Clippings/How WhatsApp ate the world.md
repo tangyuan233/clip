@@ -1,12 +1,9 @@
 ---
 title: "How WhatsApp ate the world"
-date: "2025-01-15T19:28:25+08:00"
-updated: "2024-12-09T19:29:08+08:00"
-tags:
 source: "https://restofworld.org/2024/how-whatsapp-for-business-changed-the-world/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-hostname: "restofworld.org"
 author: "Issie Lapowsky, Munira Mutaher"
-original_title: "How WhatsApp ate the world"
+published: 2024-12-09T19:29:08
+created: 2025-01-15T19:28:25
 ---
 Shivika Sabharwal’s nerves kicked in the second she spotted the size of the crowd. It was mid-September, and Sabharwal was standing center stage inside a massive event space at Mumbai’s extravagant Jio World Convention Centre. The space, which had recently hosted the star-studded wedding between billionaire heirs Anant Ambani and Radhika Merchant, had been transformed into a sea of green — green spotlights, green archways, a neon-green light display — in honor of WhatsApp’s first business summit in India.
 
@@ -14,7 +11,7 @@ Around 1,000 lanyard-wearing executives had shown up for the event, and all eyes
 
 The relatively introverted 32-year-old is a professional ceramist and not a tech expert. But she was the perfect messenger for the story that WhatsApp’s parent company, Meta, has been increasingly eager to tell: how businesses of all sizes are using its messaging app to grow.
 
-![How WhatsApp ate the world thumbnail](https://restofworld.org/2024/how-whatsapp-for-business-changed-the-world/wp-content/uploads/listen/long-reads/images/how-whatsapp-ate-the-world-e2s7tpl.jpg)
+![[file-jpg-20261206165302177.jpg|How WhatsApp ate the world thumbnail]]
 
 ### How WhatsApp ate the world
 
@@ -32,7 +29,7 @@ Sabharwal used the app to run ads on Instagram and Facebook that allowed users t
 
 WhatsApp may have transformed Sabharwal’s business. But Meta’s goal isn’t to sell pottery. Rather, Shivika Pottery Gallery is a tiny element in the larger solar system of services, features, and connections that make up WhatsApp. Summit attendees also learned about the Bengaluru transit system, which now lets people buy train tickets on WhatsApp, and about Max Life, a major Indian insurance company that uses WhatsApp to translate its services into seven regional languages. They heard from the co-founder of Delhi-based children’s food brand, Slurrp Farm, which now makes a quarter of its direct sales on WhatsApp, and from an executive at HDFC Bank, the tenth largest bank in the world, about how customers are now banking on the platform. “Our banking experience has to work for everyone, and this is where we find WhatsApp interesting,” Anjani Rathor, HDFC’s chief digital officer, told the crowd. 
 
-![](https://149346090.v2.pressablecdn.com/wp-content/projects/2024/whatsapp-parallax-header/notification-1.webp)
+![[file-webp-20261206165302194.webp]]
 
 WhatsApp is the world’s most widely used messaging app; the company says it has 2 billion daily users. These users send more than 100 billion messages every day in 60 languages across 180 countries. Some 400 million of those users are in India, WhatsApp’s biggest market, followed by another 120 million in Brazil. 
 
@@ -44,7 +41,7 @@ Lately, however, WhatsApp has been aggressively luring big businesses to its sui
 
 True to Meta’s appetite for voracious expansion, WhatsApp’s goal is nothing short of getting “every business in the world on the platform,” Nikila Srinivasan, Meta’s head of product for business messaging, told *Rest of World*. During the event in Mumbai, the company announced it would soon begin physically touring smaller cities throughout India to onboard local businesses to the app.
 
-![A portrait of Nikila Srinivasan at Meta's office in New York wearing a black sleeveless top and tailored pants, with red heels. She poses in a niche surrounded by wooden bookshelves filled with books and decorative items.](https://149346090.v2.pressablecdn.com/wp-content/uploads/2024/12/2024-P0100-Etheredge-5-40x50.jpg)
+![[file-jpg-20261206165302220.jpg|A portrait of Nikila Srinivasan at Meta's office in New York wearing a black sleeveless top and tailored pants, with red heels. She poses in a niche surrounded by wooden bookshelves filled with books and decorative items.]]
 
 [George Etheredge for Rest of World](http://georgeetheredge.com/)
 
@@ -54,17 +51,17 @@ For Meta, which has squeezed every cent out of Facebook and Instagram, WhatsApp 
 
 And yet, for that to be true, Meta will need to pull off a delicate balancing act. To get its money’s worth out of WhatsApp, it will need to transform it into a place where the world’s businesses want to spend their money, without sacrificing the privacy and simplicity that made the world flock to the app in the first place.
 
-![A photo of Meta’s MPK 21 corporate campus in Menlo Park showing a spacious office with large windows and several workstations equipped with monitors. People are seated at desks, engaged in work, with greenery visible outside.](https://149346090.v2.pressablecdn.com/wp-content/uploads/2024/12/2024-P010-Leshnov-40-40x27.jpg)
+![[file-jpg-20261206165302226.jpg|A photo of Meta’s MPK 21 corporate campus in Menlo Park showing a spacious office with large windows and several workstations equipped with monitors. People are seated at desks, engaged in work, with greenery visible outside.]]
 
 [Marissa Leshnov for Rest of World](https://www.marissaleshnov.com/)
 
-![](https://149346090.v2.pressablecdn.com/wp-content/projects/2024/whatsapp-parallax-header/separator.webp)
+![[file-webp-20261206165302237.webp]]
 
 **Before Facebook [bought](https://www.forbes.com/sites/parmyolson/2014/02/19/exclusive-inside-story-how-jan-koum-built-whatsapp-into-facebooks-new-19-billion-baby/)** WhatsApp in 2014, it was something like the anti-Facebook. Where Facebook had become a place for publicly posting photos and messages for all your friends to see, WhatsApp was all about one-on-one and small group messages. Where Facebook was loaded with ads, apps, and games, WhatsApp’s founders — former Yahoo engineers Jan Koum and Brian Acton — eschewed [unessential features](https://www.businessinsider.com/whatsapp-note-2014-2) and [publicly swore off ads](https://www.businessinsider.com/the-ceo-of-whatsapp-hates-advertising-2014-2). The company had [spent](https://www.sequoiacap.com/article/four-numbers-that-explain/) no money on marketing and had just 32 engineers at the time it was acquired. (*Rest of World* attempted to reach Koum and Acton, but received no replies).
 
 But perhaps most significantly, where Facebook [struggled](https://www.vox.com/2019/4/29/18511534/facebook-mobile-phone-f8) to adapt to the mobile era, WhatsApp, which launched in 2009, was a mobile-first product that had amassed roughly [half a billion users](https://www.businessinsider.com/facebook-buys-whatsapp-2014-2) in just five years — many of them in [countries](https://www.indiatoday.in/technology/news/story/over-70-million-whatsapp-users-in-india-225614-2014-11-03) where several people’s first experience of the internet took place on a cellphone. It did so by offering those users a cheap workaround to the [sky-high SMS prices](https://archive.nytimes.com/www.nytimes.com/idg/IDG_852573C40069388000257478004BC91D.html?ref=technology) that some telecom monopolies charged. Rather than getting hit with a bill for every message they sent, WhatsApp users spent just $1 a year for unlimited messages. That and a [$250,000 seed investment](https://www.forbes.com/sites/parmyolson/2014/02/19/exclusive-inside-story-how-jan-koum-built-whatsapp-into-facebooks-new-19-billion-baby/) were enough to keep WhatsApp financially afloat until it [raised](https://www.reuters.com/article/technology/with-whatsapp-deal-sequoia-capital-burnishes-reputation-idUSBREA1K047/) $60 million from Sequoia Capital in two separate rounds.
 
-![](https://149346090.v2.pressablecdn.com/wp-content/projects/2024/whatsapp-parallax-header/notification-2.webp)
+![[file-webp-20261206165302245.webp]]
 
 But WhatsApp wasn’t just cheap. Working out of an unmarked, converted garage in Mountain View, California, the engineering team was laser-focused on ensuring speed and reliability — whether a user was messaging from the latest iPhone in a major American city, or BlackBerrys and Nokia feature phones operating in the most remote places. “We were trying to hit every user, everywhere, on every platform,” Chris Peiffer, one of WhatsApp’s first hires and who worked at Stanford University with Koum, told *Rest of World*. He recalled hiking to a cellular dead zone in the hills near Mountain View with a Nokia C3 to test WhatsApp’s durability with limited bandwidth.
 
@@ -86,11 +83,11 @@ The first major changes came in 2016 when WhatsApp [abandoned](https://www.reute
 
 What followed was the stuff of breaking news alerts: In September 2017, Acton quit Facebook in spectacular fashion, leaving [nearly a billion dollars](https://www.forbes.com/sites/parmyolson/2018/09/26/exclusive-whatsapp-cofounder-brian-acton-gives-the-inside-story-on-deletefacebook-and-why-he-left-850-million-behind/) in unvested stock on the table on his way out. The next year, Acton urged his followers on X (previously Twitter) to “#[deletefacebook](https://www.cnbc.com/2018/03/20/whatsapp-cofounder-brian-acton-deletefacebook.html)” in the midst of a swirling data privacy scandal involving the political contractor Cambridge Analytica. One month after that, Koum [followed](https://www.washingtonpost.com/business/economy/whatsapp-founder-plans-to-leave-after-broad-clashes-with-parent-facebook/2018/04/30/49448dd2-4ca9-11e8-84a0-458a1aa9ac0a_story.html) Acton out the door. Now, the full-scale transformation of WhatsApp could begin.
 
-![Brian Acton (left) and Jan Koum (right), founders of WhatsApp, at the company's headquarters in California.](https://149346090.v2.pressablecdn.com/wp-content/uploads/2024/12/2024-Redux-h_14439858-40x27.jpg)
+![[file-jpg-20261206165302250.jpg|Brian Acton (left) and Jan Koum (right), founders of WhatsApp, at the company's headquarters in California.]]
 
 Peter DaSilva/The New York Times/Redux
 
-![](https://149346090.v2.pressablecdn.com/wp-content/projects/2024/whatsapp-parallax-header/separator.webp)
+![[file-webp-20261206165302255.webp]]
 
 **The clearest physical** metaphor for the way that the Meta machine has subsumed WhatsApp is located right inside the company’s vast Menlo Park headquarters.
 
@@ -104,7 +101,7 @@ A big part of that vision involved seizing on what Meta believes is a fertile op
 
 And yet, other studies Meta has commissioned have found that 90% of Indian consumers now message with a business at least once a week, and 66% report being frustrated with businesses that don’t offer messaging. The company has found similar results in studies of WhatsApp’s other top markets, including Indonesia and Brazil. For Meta, these two trends combined created an opening to incorporate more transactions into messaging itself.
 
-![A portrait of Alice Newton-Rex, vice president of product at WhatsApp, at Meta’s corporate campus, wearing a green blazer seated infront of a wooden bookshelf.](https://149346090.v2.pressablecdn.com/wp-content/uploads/2024/12/2024-P010-Leshnov-5-40x27.jpg)
+![[file-jpg-20261206165302259.jpg|A portrait of Alice Newton-Rex, vice president of product at WhatsApp, at Meta’s corporate campus, wearing a green blazer seated infront of a wooden bookshelf.]]
 
 [Marissa Leshnov for Rest of World](https://www.marissaleshnov.com/)
 
@@ -118,7 +115,7 @@ That includes multinational giants like L’Oréal. According to Guilherme Eler,
 
 When Covid-19 hit, consumers had little choice but to begin buying products online, and according to Eler, many turned to WhatsApp — a platform [used by 90% of Brazilians](https://www.pewresearch.org/short-reads/2024/03/22/whatsapp-and-facebook-dominate-the-social-media-landscape-in-middle-income-nations/). “We realized this was a singular opportunity to emulate the door-to-door experience,” he said.
 
-![](https://149346090.v2.pressablecdn.com/wp-content/projects/2024/whatsapp-parallax-header/notification-3.webp)
+![[file-webp-20261206165302265.webp]]
 
 L'Oréal began relying on WhatsApp as a tool for offering beauty tips and promoting products to users based on their individual skincare needs. The company soon found that open rates for messages on WhatsApp could be six times higher than on email. Customers also spent more and made more frequent purchases when they shopped via WhatsApp. “We didn't choose WhatsApp. The Latin American population chose WhatsApp,” Eler said. “We chose to be where the consumers were.”
 
@@ -128,11 +125,11 @@ Slurrp Farm’s operations on WhatsApp have since grown more sophisticated. As M
 
 And yet, for all of the success that brands have had on WhatsApp, Eler from L'Oréal believes the platform still has a long way to go in terms of the breadth of the e-commerce tools it offers. He’s still waiting for WhatsApp to introduce customer reviews and other more sophisticated e-commerce tools to its product catalogs. “I’m not fully happy,” Eler said. But, if anything, that should be encouraging news for WhatsApp, he said, because it shows “it can get way bigger.”
 
-![Interior of WhatsApp headquarters at Meta’s MPK 21 corporate campus in Menlo Park. A person is seen standing between rows of desks, and various computer monitors are visible throughout the space.](https://149346090.v2.pressablecdn.com/wp-content/uploads/2024/12/2024-P010-Leshnov-39-40x27.jpg)
+![[file-jpg-20261206165302270.jpg|Interior of WhatsApp headquarters at Meta’s MPK 21 corporate campus in Menlo Park. A person is seen standing between rows of desks, and various computer monitors are visible throughout the space.]]
 
 [Marissa Leshnov for Rest of World](https://www.marissaleshnov.com/)
 
-![](https://149346090.v2.pressablecdn.com/wp-content/projects/2024/whatsapp-parallax-header/separator.webp)
+![[file-webp-20261206165302274.webp]]
 
 **One innovation that** Meta hopes will boost WhatsApp’s value with businesses is generative AI. WhatsApp executives argue it will multiply what companies get done on the platform. Part of the reason WhatsApp has taken off as a customer service and sales channel in countries like India and Brazil, Srinivasan said, is because the price of labor there is low enough that businesses can afford to have call centers full of workers responding to WhatsApp chats. But AI, she argued, could make that possible for just about any company, anywhere. “We’re really, really bullish about the power of AI,” she told *Rest of World*. “A few years from now, I can see a world where every small business has an AI agent that's representing them.”
 
@@ -140,7 +137,7 @@ The list of AI features now packed into WhatsApp seems to grow by the month: Met
 
 Meta has also built a new [AI marketing tool](https://business.whatsapp.com/blog/new-ways-for-businesses-to-do-more-with-messaging) for its ad portal. That feature allows any business to upload a list of phone numbers for customers who have opted in to receive messages. The tool then matches that list against numbers that have been shared on Facebook and Instagram, and uses AI to determine which subset of customers would be the best fit for a given message. “This means that businesses are going to see better ROI \[return on investment\] and people will see more relevant messages,” Zuckerberg [told](https://conversations.atmeta.com/c24/vod-en?full_url=https%3A%2F%2Fconversations.atmeta.com%2Fc24%2Fvod-en%3Ffull_url%3Dhttps%253A%252F%252Fconversations.atmeta.com%252Fc24%252Fvod-en) an audience in São Paulo this summer when he introduced the tool.
 
-![](https://149346090.v2.pressablecdn.com/wp-content/projects/2024/whatsapp-parallax-header/notification-1.webp)
+![[file-webp-20261206165302280.webp]]
 
 And yet, with each new revenue-boosting feature, WhatsApp has added a little asterisk to its core privacy promises, according to Nathalie Maréchal, co-director of the privacy and data program at the Center for Democracy & Technology in Washington, D.C. “It’s not necessarily that those asterisks are illegitimate. It’s that they’re complicated,” she told *Rest of World*, “and many users are either not going to take the time, or aren’t going to prioritize, fully understanding it.” 
 

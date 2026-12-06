@@ -2,7 +2,6 @@ author:: The Observer Effect
 source:: [The Observer Effect – Marc Andreessen](https://www.theobservereffect.org/marc.html)
 clipped:: [[2022-09-14]]
 
-#source/clippings
 
 *Welcome to the first ever interview on 'The Observer Effect'. When planning for these series of interviews with interesting leaders and institutions, there was only one person I had in mind to have here first - Marc Andreessen. This interview was published on June 13th, 2020.*
 

@@ -2,7 +2,6 @@ author:: Addy Osmani
 source:: [Software Engineering - The Soft Parts](https://addyosmani.com/blog/software-engineering-soft-parts/)
 clipped:: [[2022-09-19]]
 
-#source/clippings
 
 ![A team by a computer celebrating](https://addyosmani.com/assets/images/teamwork2.png)
 

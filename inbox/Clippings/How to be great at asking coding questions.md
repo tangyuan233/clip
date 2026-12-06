@@ -2,7 +2,6 @@ author:: Gordon Zhu
 source:: [How to be great at asking coding questions](https://medium.com/@gordon_zhu/how-to-be-great-at-asking-questions-e37be04d0603)
 clipped:: [[2022-11-03]]
 
-#source/clippings
 
 *Print this out and read it now. Then post it on your wall. Each time you have a question, read this again until it becomes second nature.*
 

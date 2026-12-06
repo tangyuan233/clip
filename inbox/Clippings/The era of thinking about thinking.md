@@ -1,12 +1,9 @@
 ---
 title: "The era of thinking about thinking"
-date: "2025-01-15T18:48:21+08:00"
-updated: "2024-11-30T08:00:00+08:00"
-tags:
 source: "https://benchugg.com/writing/thinking_about_thinking/"
-hostname: "benchugg.com"
 author: "Ben Chugg"
-original_title: "The era of thinking about thinking"
+published: 2024-11-30T08:00:00
+created: 2025-01-15T18:48:21
 ---
 The era of thinking about thinking
 
@@ -29,7 +26,7 @@ While earlier societies made progress, the rate of progress was slower and the d
 
 But now there are tens or hundreds of thousands of people interested in most fields, from credentialed researchers to bloggers. And it’s easy for all of them to upload their newest idea to the internet. We’re swimming in ideas. The number of formal scientific papers has exploded (e.g., the arXiv alone [went from receiving roughly 50 monthly submissions in 1991 to over 24,000 in October 2024](https://arxiv.org/stats/monthly_submissions)), let alone the number of informal books, blogs, and podcasts.
 
-![](https://benchugg.com/assets/writing_images/number_abstracts.jpg)
+![[file-jpg-20261206165305404.jpg]]
 
 A figure from [Derek J. de Solla Price’s](https://en.wikipedia.org/wiki/Derek_J._de_Solla_Price) 1963 work on tracking the number of scientific publications over time, [*Little Science, Big Science*](https://en.wikipedia.org/wiki/Little_Science,_Big_Science). Price was one of the first people interested in tracking these trends.
 
@@ -39,7 +36,7 @@ This puts pressure on discovering new ways to organize this information, both pe
 
 This pressure also led to correspondence networks between academics so that they could tell each other about new work. Famously, [Charles Darwin sent more than 7,500 letters and received more than 6,500; Einstein sent more than 14,500 and received more than 16,000](https://www.nature.com/articles/4371251a). It also led to organized meetings and conferences between those working in the same area. The [Solvay conference of 1911](https://en.wikipedia.org/wiki/Solvay_Conference) was the first international conference on physics and chemistry, bringing together the few dozen people who were working on radiation and quanta.
 
-![](https://benchugg.com/assets/writing_images/solvay_1911.jpg)
+![[file-jpg-20261206165305433.jpg]]
 
 The first Solvay conference, held in 1911 at the Hotel Metropole in Brussels. Participants included Solvay, Lorentz, Curie, Poincaré, Planck, de Broglie, Rutherford, Langevin, and Einstein.
 

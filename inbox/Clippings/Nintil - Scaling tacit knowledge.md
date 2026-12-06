@@ -1,12 +1,9 @@
 ---
 title: "Nintil - Scaling tacit knowledge"
-date: "2025-01-20T21:57:04+08:00"
-updated: "2022-05-24T21:57:04+08:00"
-tags:
 source: "https://nintil.com/scaling-tacit-knowledge#/"
-hostname: "nintil.com"
 author: "Jose Luis Ricon"
-original_title: "Nintil - Scaling tacit knowledge"
+published: 2022-05-24T21:57:04
+created: 2025-01-20T21:57:04
 ---
 > Nobel Prize winner P.B. Medawar once wrote, in Advice to a Young Scientist, that 'any scientist of any age who wants to make important discoveries must study important problems.' But what makes a problem "important"? And how do you know it when you see it? **The answers don't come from reading them in a book, or even by explicitly being taught them. More often, they're conveyed by example, through the slow accretion of mumbled asides and grumbled curses, by smiles, frowns, and exclamations over years of a close working relationship between an established scientist and his or her protege**. ([Apprentice to Genius](https://www.amazon.com/Apprentice-Genius-Making-Scientific-Dynasty/dp/0801847575/ref=sr_1_1?crid=8INZEZHTIK12&keywords=apprentice+to+genius&qid=1636312702&sprefix=apprentice+to+genius%2Caps%2C142&sr=8-1))  
 > 诺贝尔奖得主 P.B.梅达沃在《致年轻科学家》一书中曾写道：“任何年龄的科学家，如果想要做出重要发现，就必须研究重要问题。”但什么才是一个“重要”的问题？你如何知道它何时出现？答案并非来自书本阅读，甚至也不是通过明确的教学获得。更常见的是，它们通过例子传达，通过多年的密切合作中，一位资深科学家和他的门生之间的咕哝、抱怨、微笑、皱眉和惊呼逐渐积累而成。（天才的学徒）
@@ -20,7 +17,7 @@ As someone who's an example of being in that inner loop, I thought it'd be worth
 Ben is not the only one with a person-first approach to learning: In the same Twitter thread, Alexey Guzey [joins](https://twitter.com/ArtirKel/status/1446187172873179139) Ben with a 90/10 split between talking to people and reading. This is not due to some limitation with the written vs verbal form. There are some people out there like Rob [Wiblin](https://medium.com/@robertwiblin/have-the-attention-span-of-a-goldfish-heres-how-to-read-long-things-761bcec9f2dc) that find it hard to read anything at all. Ben and Alexey's point is very different: Is there knowledge that can only be gained by talking to the experts? Is it faster to gain certain kinds of knowledge by talking to the experts?  
 本不是唯一一个采用以人为本的学习方法的人：在同样的 Twitter 帖子中，Alexey Guzey 与 Ben 一起，以 90/10 的比例在与人交谈和阅读之间分配时间。这并非由于书面形式与口头形式的某些限制。有些人，比如 Rob Wiblin，发现阅读任何东西都很困难。Ben 和 Alexey 的观点非常不同：是否只有通过与专家交谈才能获得某些知识？通过与专家交谈是否可以更快地获得某些类型的知识？
 
-![image-20211206154513101](https://nintil.com/images/2021-10-07-on-tacit-knowledge-in-science/image-20211206154513101.png)
+![[file-png-20261206165303595.png|image-20211206154513101]]
 
 Ben Reinhardt doing research  
 本·雷因哈特进行研究

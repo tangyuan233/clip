@@ -2,7 +2,6 @@ author:: Jon Moore
 source:: [Changing How You Solve Problems - Silicon Valley Product Group](https://www.svpg.com/changing-how-you-solve-problems/)
 clipped:: [[2022-09-23]]
 
-#source/clippings
 
 By Jon Moore and Marty Cagan
 

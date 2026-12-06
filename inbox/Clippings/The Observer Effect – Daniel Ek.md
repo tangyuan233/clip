@@ -2,7 +2,6 @@ author:: The Observer Effect
 source:: [The Observer Effect – Daniel Ek](https://www.theobservereffect.org/daniel.html)
 clipped:: [[2022-09-14]]
 
-#source/clippings
 
 *Welcome to the second interview on 'The Observer Effect'. We are lucky to have one of the most influential founders/CEOs in technology and media - Daniel Ek, Founder and CEO of Spotify. This interview was published on 4th October, 2020.*
 

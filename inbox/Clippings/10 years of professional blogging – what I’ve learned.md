@@ -2,7 +2,6 @@ author:: Andrew Chen
 source:: [10 years of professional blogging – what I’ve learned](https://andrewchen.com/professional-blogging/?utm_source=convertkit&utm_medium=email&utm_campaign=Coolest+Things+I+Learned+This+Week%20-%202418700)
 clipped:: [[2022-09-26]]
 
-#source/clippings
 
 **Building your personal bat signal**  
 I want to cross-pollinate a [tweetstorm](https://twitter.com/andrewchen/status/890076892698750976?ref_src=twsrc%5Etfw&ref_url=http%3A%2F%2Fandrewchen.co%2F%3Fp%3D4182) on lessons I’ve learned from a decade of professional writing. In a way, it’s a followup to some more general life lessons from [10 years of living in the Bay Area](http://andrewchen.co/10-years/). Writing has been enormously impactful from a professional standpoint, and I continue to recommend to everyone – especially folks who are new to the Bay Area – to do it as a way to send out the “bat signal” on their aspirations, ideas, and interests.

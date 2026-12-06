@@ -2,7 +2,6 @@ author:: Wikimedia Foundation, Inc.
 source:: [Things You Should Know About Databases](https://architecturenotes.co/things-you-should-know-about-databases/)
 clipped:: [[2022-09-26]]
 
-#source/clippings
 
 It is often surprising how little is known about how databases operate at a surface level, considering they store almost all of the states in our applications. Yet, it's foundational to the overall success of most systems. So today, I will explain the two most important topics when working with RDBMSs indexes and transactions.
 

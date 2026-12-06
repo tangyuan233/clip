@@ -1,12 +1,9 @@
 ---
 title: "The Economics of Data Businesses"
-date: "2025-01-24T23:33:24+08:00"
-updated: "2022-01-29T22:51:36+08:00"
-tags:
 source: "https://pivotal.substack.com/p/economics-of-data-biz"
-hostname: "pivotal.substack.com"
 author: "Abraham Thomas"
-original_title: "The Economics of Data Businesses"
+published: 2022-01-29T22:51:36
+created: 2025-01-24T23:33:24
 ---
 A handful of business models dominate tech today: SaaS, marketplaces, e-commerce, on-demand, social networks and so on. Most of these business models have been studied widely, both their execution and their underlying dynamics.
 
@@ -22,7 +19,7 @@ Google, Bloomberg, Yelp, and ZoomInfo are all data businesses. They acquire thei
 
 Successful data businesses are **all** built around a unique or proprietary data asset. There are a few ways to build such an asset:
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F327acaff-a3e7-4699-9073-09f64dc1456c_2492x1245.jpeg)
+![[file-jpg-20261206165305226.jpg]]
 
 - **Brute force:** You throw resources at the task of primary data collection. Examples: Google crawling every website in the world; Planet launching 100s of micro-satellites; ZoomInfo cold-calling company switchboards to verify contact info. This is the most common and, despite the expense, often the best way to create a new data asset.
 - **Aggregate and harmonize:** You take data that others have collected and published (often for free), and you aggregate, link, and harmonize the data. Example: Reuters standardizing printed financial statements in the 1970s.
@@ -58,7 +55,7 @@ You’ll that none of the above data acquisition methods are ‘easy’. They ne
 
 Adding to the problem is the fact that almost all data products have a **‘minimum viable corpus’** — a size below which the data simply isn't useful. This parallels the concept of a minimum viable product in software, but an MVC is usually much harder to build than an MVP.
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F7b8d3bec-5a34-46c1-8422-9993b492bdab_1613x1246.jpeg)
+![[file-jpg-20261206165305233.jpg]]
 
 The analogy with software doesn’t end there. Almost every apart of the software business stack has an equivalent in the data business stack. Where software firms invest in devops, QA and product, data firms have to invest in data ops, data QA, and data product. These tend to be just as complex, with the extra hurdle that third-party providers are rare, hence you often have to build this infra in-house. All of this is expensive.
 
@@ -93,7 +90,7 @@ Why so? Here’s how it works:
 - The combination of recurring revenue, avenues for upsell, and must-have status means your NRR and LTV are terrific.
 - You can unlock new channels of data acquisition, most notably customer contribution loops. Models like give-to-get, payment in kind, and affiliate partnerships are now accessible to you. (They weren’t previously, because you were too small to be sufficiently attractive.)
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fff0ace7d-3759-44d3-a08b-987215faea79_2278x1144.jpeg)
+![[file-jpg-20261206165305243.jpg]]
 
 - You can also create data quality loops: get customers to not just contribute, but also verify their own as well as third-party data for you, either explicitly or through various behavioural and software hooks.
 - You can use your data to power your customer acquisition, most notably with a data content loop. Data content loops can be simultaneously cheaper, more scalable *and* more defensible than most other go-to-market channels, as shown by Expedia, GlassDoor and Zillow.
@@ -196,7 +193,7 @@ And finally, incumbents can use certain tactics to bolster their structural adva
 
 Put it all together, and mature data business have a set of flywheels and compounding structural advantages that are almost impossible to displace:
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2f6b87e-1e98-4261-99ca-45d9b3653bba_1684x2034.jpeg)
+![[file-jpg-20261206165305251.jpg]]
 
 But data businesses aren’t quite winner-takes-all. Instead, the biggest ones tend to form duopolies — think Visa and Mastercard, Nasdaq and NYSE, Google and Facebook, Moody’s and S&P, Experian and Equifax, Bloomberg and Refinitiv. I suspect this has more to do with *de facto* government policy than with actual business dynamics.
 

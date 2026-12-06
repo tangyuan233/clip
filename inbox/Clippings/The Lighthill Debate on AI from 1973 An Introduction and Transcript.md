@@ -1,16 +1,13 @@
 ---
 title: "The Lighthill Debate on AI from 1973: An Introduction and Transcript"
-date: "2025-01-25T22:36:39+08:00"
-updated: "2024-02-26T22:36:39+08:00"
-tags:
 source: "https://github.com/Dicklesworthstone/the_lighthill_debate_on_ai/blob/main/README.md#the-lighthill-debate-on-ai-from-1973-an-introduction-and-transcript"
-hostname: "github.com"
 author: "Dicklesworthstone"
-original_title: "The Lighthill Debate on AI from 1973: An Introduction and Transcript"
+published: 2024-02-26T22:36:39
+created: 2025-01-25T22:36:39
 ---
 ## The Lighthill Debate on AI from 1973: An Introduction and Transcript
 
-[![Illustration](https://raw.githubusercontent.com/Dicklesworthstone/the_lighthill_debate_on_ai/main/illlustration.webp)](https://raw.githubusercontent.com/Dicklesworthstone/the_lighthill_debate_on_ai/main/illlustration.webp)
+[![[file-webp-20261206165308914.webp|[file-webp-20261206165305337.webp|Illustration]]]]
 
 ## Introduction (*by Jeffrey Emanuel*)
 
@@ -36,7 +33,7 @@ Lighthill's final remarks in the debate are
 
 Sadly, Lighthill died in 1997 from a heart valve rupture while swimming around the island of Sark, so he didn't live to see it. But his son and 4 daughters are very much still alive, and they have indeed lived to see what I suspect even Lighthill would admit is a compelling indication that the "mirage" of AI just might be real after all.
 
-| [![Profile Photos of the Speakers](https://raw.githubusercontent.com/Dicklesworthstone/the_lighthill_debate_on_ai/main/speakers_profile_photos.webp)](https://raw.githubusercontent.com/Dicklesworthstone/the_lighthill_debate_on_ai/main/speakers_profile_photos.webp) |
+| [![[file-webp-20261206165308921.webp|[file-webp-20261206165305348.webp|Profile Photos of the Speakers]]]] |
 | --- |
 | *The Speakers (left to right): Don Michie; John McCarthy; James Lighthill; Richard Gregory* |
 

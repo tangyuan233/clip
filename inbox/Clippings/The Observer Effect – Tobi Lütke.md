@@ -2,7 +2,6 @@ author:: The Observer Effect
 source:: [The Observer Effect – Tobi Lütke](https://www.theobservereffect.org/tobi.html)
 clipped:: [[2022-09-14]]
 
-#source/clippings
 
 *Welcome to the third interview on 'The Observer Effect'. We are lucky to have one of the most interesting founders in technology and commerce - Tobi Lütke, Founder and CEO of Shopify. This interview was published on December 16th, 2020.*
 

@@ -1,12 +1,9 @@
 ---
-title: When To Do What You Love
-date: 2025-03-03T22:56:07+08:00
-updated: 2024-09-03T22:56:07+08:00
-tags: 
-source: https://paulgraham.com/when.html
-hostname: paulgraham.com
-author: Paul Graham
-original_title: When To Do What You Love
+title: "When To Do What You Love"
+source: "https://paulgraham.com/when.html"
+author: "Paul Graham"
+published: 2024-09-03T14:56:07
+created: 2025-03-03T14:56:07
 ---
 
 There's some debate about whether it's a good idea to "follow your passion." In fact the question is impossible to answer with a simple yes or no. Sometimes you should and sometimes you shouldn't, but the border between should and shouldn't is very complicated. The only way to give a general answer is to trace it.

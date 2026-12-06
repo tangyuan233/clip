@@ -2,7 +2,6 @@ author:: Zeb Evans
 source:: [3 Things I Learned Bootstrapping ClickUp to $20M ARR in the World’s Most Competitive Industry | ClickUp](https://clickup.com/blog/3-things-i-learned-bootstrapping-clickup/?utm_campaign=%E9%9A%8F%E6%84%8F%E6%90%9C%E5%AF%BB&utm_medium=email&utm_source=Revue%20newsletter)
 clipped:: [[2022-09-19]]
 
-#source/clippings
 
 *This article was originally published on [SaaStr.](https://www.saastr.com/3-things-i-learned-bootstrapping-to-20m-arr-in-the-worlds-most-competitive-industry/)*
 

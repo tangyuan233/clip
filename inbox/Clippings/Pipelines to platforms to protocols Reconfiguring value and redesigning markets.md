@@ -1,12 +1,9 @@
 ---
 title: "Pipelines to platforms to protocols: Reconfiguring value and redesigning markets"
-date: "2025-01-20T22:01:00+08:00"
-updated: "2022-01-19T22:29:37+08:00"
-tags:
 source: "https://platforms.substack.com/p/pipelines-to-platforms-to-protocols"
-hostname: "platforms.substack.com"
 author: "Sangeet Paul Choudary"
-original_title: "Pipelines to platforms to protocols: Reconfiguring value and redesigning markets"
+published: 2022-01-19T22:29:37
+created: 2025-01-20T22:01:00
 ---
 From the compass to the printing press, steam engine to electric lightbulb, economic history shows that whenever technology disrupts the market forces of production and consumption, value creation will change in step. The level to which individual players benefit from these technological gains is then dictated by the degree of market power they wield.  
 从指南针到印刷机，从蒸汽机到电灯泡，经济史表明，每当技术颠覆生产和消费的市场力量时，价值创造就会相应改变。个人玩家从这些技术进步中受益的程度，随后由他们所拥有的市场力量程度所决定。
@@ -20,7 +17,7 @@ This, I believe, is the real shift of our time - a fundamental redesign in value
 This article explains why this transition matters and is increasingly inevitable.  
 这篇文章解释了为什么这次转型很重要，并且越来越不可避免。
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F645d33e5-b3ec-41f4-a14e-708dcf3c1165_1400x787.png)
+![[file-jpg-20261206165304068.jpg]]
 
 But first…  首先…
 
@@ -36,7 +33,7 @@ Finally, **the shift to globalization and international trade**, spurred further
 By perfecting the technologies of mass production, mass consumption, and global connectivity, the industrial era perfected its ability to scale value creation through the pipeline model and benefit from supply-side economies of scale.  
 通过完善大规模生产、大规模消费和全球连接的技术，工业时代通过管道模型实现了价值创造的规模化，并从供给侧规模经济中获益。
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9c05aac7-9a28-4e18-b8b3-ccfa75c7c65e_1920x1080.png)
+![[file-jpg-20261206165304074.jpg]]
 
 Throughout history, technological shifts and market forces have worked together to drive new paradigms for value creation. With the rise of the internet and of digital technologies, this combination of technological changes and market forces drove the shift from pipelines to platforms.  
 自古以来，技术变革和市场力量共同推动价值创造新模式的形成。随着互联网和数字技术的兴起，这种技术变革与市场力量的结合推动了从管道到平台的转变。
@@ -56,7 +53,7 @@ Platforms rearchitected value creation away from ‘mass production connected to
 In achieving the above, platforms created massive value while also gaining inordinate market power. Demand-side economies of scale — manifested through network effects and learning effects — coalesced entire markets around a few dominant platforms.  
 在实现上述目标的过程中，平台创造了巨大的价值，同时也获得了过度的市场力量。需求侧规模经济——通过网络效应和学习效应体现——将整个市场凝聚在少数几个主导平台周围。
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F89da2018-daad-4fbd-bee0-2a5e8cb47684_1920x1080.png)
+![[file-jpg-20261206165304095.jpg]]
 
 We’re just warming up before we dive into the implications of this shift.  
 我们只是在深入探讨这一转变的影响之前热身。
@@ -81,7 +78,7 @@ In addition to improving returns on production, protocols — particularly, thro
 On the consumption side, **protocols disentangle consumers from the lock-in enforced by platforms**. Platforms drove market efficiencies by leveraging data to reduce search costs and verification costs. This involved an inherent trade-off as market participants — particularly consumers — needed to surrender their data to the platform to benefit from these market efficiencies. This surrender of data and attendant lock-in increased the risks of privacy invasion, loss of agency through over-dependance, and unilateral censorship as centralized platforms could change their policies at will.  
 在消费端，协议解除了消费者受平台强制锁定的束缚。平台通过利用数据来降低搜索成本和验证成本，从而推动了市场效率。这涉及一个固有的权衡，因为市场参与者——尤其是消费者——需要向平台提交他们的数据以从这些市场效率中受益。这种数据提交和随之而来的锁定增加了隐私侵犯、过度依赖导致的权力丧失以及单方面审查的风险，因为中心化平台可以随意更改其政策。
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F25dd35e3-2a46-4da4-9060-0e86a5138eb0_1920x1080.png)
+![[file-jpg-20261206165304101.jpg]]
 
 Blockchain protocols **reduce transaction verification costs without absorbing these costs as intermediaries** and, instead, allowing market actors to verify transactions and enforce contracts, while preserving data privacy. Since identity and data no longer need to be locked-in to a platform to verify and impute trust to transactions, consumer identity now becomes interoperable and consumers can participate across multiple platforms and protocols, while retaining custodianship over their identity.  
 区块链协议降低了交易验证成本，同时不将这些成本吸收为中介，而是允许市场参与者验证交易和执行合同，同时保护数据隐私。由于身份和数据不再需要锁定在平台上以验证和赋予交易信任，消费者的身份现在变得可互操作，消费者可以在多个平台和协议中参与，同时保留对其身份的控制权。
@@ -95,7 +92,7 @@ Protocols bring decentralised ownership, giving creators greater control over wh
 With protocols, property rights go back to the creator and identity goes back to the consumer. But much like pipelines needed standards in global supply chains and platforms needed a global compute infrastructure, protocols require a new operating infrastructure to manage decentralized transaction execution at scale. **Global contract execution** therefore becomes very important. The rise of blockchain and distributed ledgers provides a shared view of the history of transactions: who owns what and when. Smart contracts give a shared infrastructure for executing these at scale. Again, technology brings changes in production and consumption together, creating a new mechanism for managing market activity.  
 协议下，财产权回归创作者，身份权回归消费者。但正如全球供应链需要标准，平台需要全球计算基础设施一样，协议需要一个新的运营基础设施来管理大规模的去中心化交易执行。因此，全球合同执行变得非常重要。区块链和分布式账本的出现提供了交易历史的共享视图：谁拥有什么以及何时拥有。智能合约提供了一个共享的基础设施来大规模执行这些操作。再次，技术将生产和消费的变化结合起来，创造了一种管理市场活动的新机制。
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2e7cf5e9-7efd-4242-a420-5fa2c19099ba_1920x1080.png)
+![[file-jpg-20261206165304105.jpg]]
 
 While it’s now undisputed that there was a significant shift from pipelines to platforms, I believe we are now in the early innings of a similar shift from platforms to protocols. Much like the arrival of platforms didn’t signal the end of pipelines, the emergence of protocols will not end the era of platforms. Instead, pipelines, platforms, and protocols, will co-exist as different mechanisms to organize and configure value in the economy. Some parts of the economy will be best managed through platforms, while other use cases will lend themselves to decentralized protocol-based management.  
 尽管现在普遍认为从管道到平台发生了重大转变，但我相信我们现在正处于从平台到协议的类似转变的早期阶段。就像平台的到来并没有预示管道的终结一样，协议的出现也不会结束平台的时代。相反，管道、平台和协议将作为组织和管理经济中价值的不同机制共存。经济的一些部分将最好通过平台来管理，而其他用例则更适合基于去中心化协议的管理。

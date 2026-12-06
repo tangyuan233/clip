@@ -1,14 +1,11 @@
 ---
 title: "The Dialectic of Enlightenment by Adorno and Horkheimer | Notes & Summary"
-date: "2025-01-21T22:23:43+08:00"
-updated: "2019-12-25T05:45:00+08:00"
-tags:
 source: "https://www.johnathanbi.com/p/the-dialectic-of-enlightenment?utm_source=convertkit&utm_medium=email&utm_campaign=Friday%20Finds%20(Books%2C%20GPT%2C%20Philosophy%2C%20History%2C%20Google)%20-%2011292256"
-hostname: "johnathanbi.com"
 author: "Johnathan Bi"
-original_title: "The Dialectic of Enlightenment by Adorno and Horkheimer | Notes & Summary"
+published: 2019-12-25T05:45:00
+created: 2025-01-21T22:23:43
 ---
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa979cbab-d49e-4cb0-b708-9806653a2d63_242x412.jpeg)
+![[file-jpg-20261206165305220.jpg]]
 
 *The Dialectic of Enlightenment* is worth reading because and not despite the seeming absurdity of its central claim: the history of humanity is one of regress rather than progress. Furthermore, the culprit for this regress is the pride of modernity: our increased ability to control and manipulate the external world. While the conclusions of the text may be too pessimistic and extreme, the main critiques within it of mathematics, science, abstraction and knowledge in general are nonetheless relevant.  
 《启蒙辩证法》值得一读，不仅因为其核心主张看似荒谬：人类的历史是退步而非进步的历史。此外，这一退步的罪魁祸首是现代性的骄傲：我们控制和操纵外部世界的能力日益增强。尽管文本的结论可能过于悲观和极端，但其中对数学、科学、抽象以及一般知识的主要批判仍然具有现实意义。

@@ -1,16 +1,13 @@
 ---
 title: "Stay Hungry, Stay Foolish"
-date: "2025-06-24T21:59:10+08:00"
-updated: "2025-06-24T21:59:10+08:00"
-tags:
 source: "https://stevejobsarchive.com/exhibits/stay-hungry-stay-foolish?ref=sidebar"
-hostname: "stevejobsarchive.com"
 author: "Steve Jobs Archive"
-original_title: "Stay Hungry, Stay Foolish"
+published: 2025-06-24T21:59:10
+created: 2025-06-24T21:59:10
 ---
 [Home](https://stevejobsarchive.com/)
 
-![Steve Jobs stands behind a lectern and smiles at the crowd off-camera. He wears a black graduation gown with red regalia.](https://res.cloudinary.com/dkpjmxbwo/image/upload/c_fill,w_1539/f_auto/q_auto/v1/Stanford/Steve_Jobs_Stanford_Commencement-retouched_r5myts?_a=DATAdtfiZAA0)
+![[file-jpg-20261206165304765.jpg|Steve Jobs stands behind a lectern and smiles at the crowd off-camera. He wears a black graduation gown with red regalia.]]
 
 Steve at the lectern, June 12, 2005. Photograph by Linda A. Cicero. Courtesy Stanford University.
 
@@ -28,7 +25,7 @@ He did not know he wasn’t the students’ top choice for a speaker. They wante
 
 In the six months between the invitation from Stanford president John Hennessy and commencement, Steve sent himself notes, outlines, and drafts of ideas. As the date grew closer, the PR team at Apple began offering suggestions. He did not use them. Steve requested ideas from the four senior class co-presidents; they sent him thoughts and didn't hear back. He asked friends for advice. In the end, in the final weeks before graduation, Steve, working in close consultation with his wife Laurene, wrote the speech himself.
 
-![](https://res.cloudinary.com/dkpjmxbwo/image/upload/c_fill,w_1539/f_auto/q_auto/v1/Stanford/Commencement_Jan15_1035AM_V3-4_wnfg7b?_a=DATAdtfiZAA0)
+![[file-png-20261206165304772.png]]
 
 In the weeks leading up to commencement, Steve emailed himself speech ideas. Courtesy Apple.
 
@@ -36,7 +33,7 @@ Standing at the podium on a scorching day at Stanford Stadium, wearing jeans, a 
 
 Fifteen minutes, and it was over. In the audience, many students had been too distracted to pay full attention. There were beach balls to bat away, drinks and fans to deploy against the sweltering heat, families to find in the crowd, and a game of “Commencement Bingo” to play. Many graduates only recognized the importance of the speech later, when others asked.
 
-![](https://res.cloudinary.com/dkpjmxbwo/image/upload/c_fill,w_1539/f_auto/q_auto/v1/FPO%20Assets/Stanford/050609-274_rodfvr?_a=DATAdtfiZAA0)
+![[file-jpg-20261206165304781.jpg]]
 
 Steve moments after the conclusion of his speech. Photograph by Linda A. Cicero. Courtesy Stanford University.
 
@@ -44,6 +41,6 @@ A few days after the ceremony, the class co-presidents sent Steve an appreciativ
 
 ## Steve’s Speech
 
-![Video preview](https://res.cloudinary.com/dkpjmxbwo/video/upload/q_auto:low/f_auto/c_fill,w_150/du_5,so_0/ac_none/f_auto/v1/FPO%20Assets/Stanford_Speech_Upres_udzwsq?_a=DATAdtAAZAA0)
+![[file-png-20261206165304789.png|Video preview]]
 
 To commemorate the 20th anniversary of the speech, this video has been newly enhanced from SD to HD.

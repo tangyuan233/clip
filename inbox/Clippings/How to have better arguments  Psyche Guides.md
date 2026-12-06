@@ -1,12 +1,9 @@
 ---
 title: "How to have better arguments | Psyche Guides"
-date: "2025-01-16T22:23:39+08:00"
-updated: "2022-09-21T18:00:00+08:00"
-tags:
 source: "https://psyche.co/guides/how-to-have-arguments-that-change-minds-including-your-own?utm_source=Aeon+Newsletter&utm_campaign=abf077a533-EMAIL_CAMPAIGN_2022_09_21_07_40&utm_medium=email&utm_term=0_411a82e59d-abf077a533-72830676"
-hostname: "psyche.co"
 author: "Scott Aikin, John Casey"
-original_title: "How to have better arguments | Psyche Guides"
+published: 2022-09-21T18:00:00
+created: 2025-01-16T22:23:39
 ---
 ## Need to know
 

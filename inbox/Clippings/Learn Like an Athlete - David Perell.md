@@ -2,7 +2,6 @@ author:: David Perell
 source:: [Learn Like an Athlete - David Perell](https://perell.com/essay/learn-like-an-athlete/?utm_source=convertkit&utm_medium=email&utm_campaign=Friday+Finds+%28Practice%2C+Learning%2C+Masculinity%2C+Music%29%20-%209237325)
 clipped:: [[2022-10-21]]
 
-#source/clippings
 
 LeBron James didn’t always have thick calves, a raging six-pack, and arms like the Incredible Hulk.
 

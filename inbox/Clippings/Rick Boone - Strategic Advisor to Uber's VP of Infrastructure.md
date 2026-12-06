@@ -2,7 +2,6 @@ author:: Rick Boone
 source:: [Rick Boone - Strategic Advisor to Uber's VP of Infrastructure](https://staffeng.com/stories/rick-boone)
 clipped:: [[2022-09-19]]
 
-#source/clippings
 
 ## Rick Boone
 

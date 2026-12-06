@@ -1,12 +1,9 @@
 ---
 title: "How quantum teleportation works"
-date: "2025-01-25T22:38:55+08:00"
-updated: "2025-01-25T22:38:55+08:00"
-tags:
 source: "https://quantum.country/teleportation"
-hostname: "quantum.country"
 author: "Andy Matuschak"
-original_title: "How quantum teleportation works"
+published: 2025-01-25T22:38:55
+created: 2025-01-25T22:38:55
 ---
 According to an old Mexican folk story, on October 24, 1593 a Spanish soldier named Gil Pérez was guarding the Governor's Palace in Manila, in what is today known as the Philippines. The Governor had been assassinated by pirates on the previous night, and the soldiers guarding the palace were exhausted. Tired, Pérez leaned against a wall, and shut his eyes.
 
@@ -78,17 +75,17 @@ $$
 
 one qubit in Alice's possession, the other in Bob's possession. This can be arranged in many ways. One way, for instance, is for Bob to perform the following quantum circuit in his laboratory:
 
-![](https://quantum.country/assets3/ent_state.png)
+![[file-png-20261206165302297.png]]
 
 With that done, Bob sends one of the two qubits to Alice. It doesn't matter which qubit he sends, since the state is symmetric. We can now depict the three qubits as:
 
-![](https://quantum.country/assets3/init.png)
+![[file-png-20261206165302328.png]]
 
 Here, the top two qubits belong to Alice. And the third qubit is in Bob's possession. This representation has the drawback that you've got to keep in mind which qubits belong to Alice, and which to Bob. We could make this easier by inserting some vertical space between the second and third qubits (and people sometimes do exactly this), but it's not that much work to remember, so we'll stick with the more compact representation.
 
 The quantum circuit language is also a nice way to depict the rest of the quantum teleportation protocol. Here it is:
 
-![](https://quantum.country/assets3/teleport.png)
+![[file-png-20261206165302365.png]]
 
 Most of this is pretty transparent. Alice starts with an unknown quantum state, 
 $$
@@ -414,7 +411,7 @@ With that said, let me show you one approach to doing the verification.
 
 Let's start by recalling the circuit depicting the protocol:
 
-![](https://quantum.country/assets3/teleport.png)
+![[file-png-20261206165302386.png]]
 
 Writing 
 $$
@@ -573,7 +570,7 @@ $$
 
 We now have a basic picture of quantum teleportation, and have verified that it works. Let me summarize the key elements, followed by some questions reviewing those elements of the protocol not covered by earlier questions. The quantum circuit representation for teleportation is as follows:
 
-![](https://quantum.country/assets3/teleport.png)
+![[file-png-20261206165302390.png]]
 
 In more descriptive prose, teleportation is achieved in four steps:
 

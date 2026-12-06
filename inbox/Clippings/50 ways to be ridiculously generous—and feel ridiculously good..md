@@ -2,7 +2,6 @@ author:: Alexandra Franzen
 source:: [50 ways to be ridiculously generous—and feel ridiculously good.](https://www.youcangetitdone.com/post/50-ways)
 clipped:: [[2022-10-02]]
 
-#source/clippings
 
 I realized—many years ago—that when I behave generously, I feel rich. I like to feel rich. So I choose to be generous.
 

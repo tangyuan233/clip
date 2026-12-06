@@ -1,12 +1,8 @@
 ---
 title: "How a startup loses its spark"
-date: "2025-02-06T21:43:22+08:00"
-updated: "2023-08-06T21:43:22+08:00"
-tags:
 source: "https://blog.johnqian.com/startup-spark"
-hostname: "blog.johnqian.com"
-author:
-original_title: "How a startup loses its spark"
+published: 2023-08-06T21:43:22
+created: 2025-02-06T21:43:22
 ---
 At a well-run seed stage startup, engineers will often describe the work experience as *intoxicating*. At a larger company, the best you get is "enjoyable". Why does this happen? Is it inevitable?
 

@@ -1,12 +1,9 @@
 ---
 title: "The Social Media Sea Change"
-date: "2025-02-06T21:30:58+08:00"
-updated: "2025-01-19T21:36:45+08:00"
-tags:
 source: "https://annehelen.substack.com/p/the-social-media-sea-change"
-hostname: "annehelen.substack.com"
 author: "Anne Helen Petersen"
-original_title: "The Social Media Sea Change"
+published: 2025-01-19T21:36:45
+created: 2025-02-06T21:30:58
 ---
 ***If you missed it from earlier this week: [I’ve put together a bunch of ways you can help those in LA \*right now.\*](https://annehelen.substack.com/p/blake-lively-reshoots-the-end-of)***
 
@@ -20,7 +17,7 @@ If you have a question for a divorced person, you can submit it [here](https://f
 
 *You get access to the weekly **Things I Read and Loved** at the end of the Sunday newsletter, the massive links/recs posts, the ability to comment, and the knowledge that you’re paying for the stuff that adds value to your life. Plus, there’s the addictive & useful threads: like Friday’s on **[The Most Beautiful Swim You’ve Ever Taken](https://annehelen.substack.com/p/the-most-beautiful-swim-youve-ever)**, and this month’s “**[What Are You Reading](https://annehelen.substack.com/p/what-are-you-reading-in-november)**” (1100+ comments and suggestions!)*
 
-![](https://substackcdn.com/image/fetch/w_2400,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bd79790-a88b-487e-a0cf-72bb0cb42422_2310x1298.jpeg)
+![[file-jpg-20261206165305366.jpg]]
 
 Abandoned Concrete Barges from World War II in the River Thames (Aerial Essex / Getty)
 
@@ -34,7 +31,7 @@ I told myself I’d put both Instagram and email back on my phone at the end of 
 
 I read the news of the Los Angeles fires on news sites and in newsletters instead of being barraged by it on Instagram. I open my email on my computer and sort through the accumulation in a massive chunk — like my PO Box, when I haven’t gone for a few days — instead of bit by distracting bit. I find myself diverting my scroll energy to Facebook, where I still have an account to access dahlia groups, but it feels even more gross than before: a wasteland of AI accounts promising blue dahlias and weight loss reels and suggestions to friends of friends who haven’t updated their Facebook accounts in nearly a decade. It’s like a frat house basement at 10 am. *Why the fuck am I here.*
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2efdd416-b066-45f2-934a-8e0edbcb6b3e_1402x1512.png)
+![[file-jpg-20261206165305388.jpg]]
 
 HOW, FOR EXAMPLE, DID THIS GET IN MY FEED
 

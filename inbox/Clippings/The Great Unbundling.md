@@ -1,12 +1,9 @@
 ---
 title: "The Great Unbundling"
-date: "2025-09-07T00:55:40+08:00"
-updated: "2017-01-19T00:49:21+08:00"
-tags:
 source: "https://stratechery.com/2017/the-great-unbundling/"
-hostname: "stratechery.com"
 author: "An Interview with “Apple in China” Author Patrick McGee"
-original_title: "The Great Unbundling"
+published: 2017-01-19T00:49:21
+created: 2025-09-07T00:55:40
 ---
 [Skip to content](https://stratechery.com/2017/the-great-unbundling/#wp--skip-link--target)
 
@@ -16,25 +13,25 @@ To say that the Internet has changed the media business is so obvious it barely 
 
 Nearly all media in the pre-Internet era functioned under the same general model:
 
-[![img_0107](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0107.png?resize=640%2C196&ssl=1)](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0107.png?ssl=1)
+[![[file-png-20261206165307600.png|[file-png-20261206165305257.png|img_0107]]]]
 
 Note that there are two parts in this model when it comes to making money — distribution and then integration — and the order matters. Distribution required massive up-front investment, whether that be printing presses, radio airplay and physical media, or broadcast licenses and cable wires; the payoff was that those that owned distribution could create money-making integrations:
 
 **Print:** Newspapers and magazines primarily made money by integrating editorial and advertisements into a single publication:
 
-[![img_0113](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0113.png?resize=640%2C221&ssl=1)](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0113.png?ssl=1)
+[![[file-png-20261206165307606.png|[file-png-20261206165305272.png|img_0113]]]]
 
 **Music:** Record labels primarily made money by integrating back catalogs with new acts (which over time became part of the back catalog in their own right):
 
-[![img_0111](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0111.png?resize=640%2C226&ssl=1)](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0111.png?ssl=1)
+[![[file-png-20261206165307610.png|[file-png-20261206165305277.png|img_0111]]]]
 
 **TV:** Broadcast TV functioned similarly to print; control of distribution (via broadcast licenses) made it possible to integrate programming and advertising:
 
-[![img_0110](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0110.png?resize=640%2C233&ssl=1)](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0110.png?ssl=1)
+[![[file-png-20261206165307614.png|[file-png-20261206165305287.png|img_0110]]]]
 
 Cable TV combined the broadcast TV model with bundling, a particular form of integration:
 
-[![img_0109](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0109.png?resize=640%2C246&ssl=1)](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0109.png?ssl=1)
+[![[file-png-20261206165307618.png|[file-png-20261206165305293.png|img_0109]]]]
 
 #### The Economics of Bundling
 
@@ -42,7 +39,7 @@ It is important to understand the economics of bundling; Chris Dixon has [writte
 
 > Under assumptions that apply to most information-based businesses, bundling benefits buyers and sellers. Consider the following simple model for the willingness-to-pay of two cable buyers, the “sports lover” and the “history lover”:
 > 
-> [![screen-shot-2012-07-05-at-6-24-27-pm](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/screen-shot-2012-07-05-at-6-24-27-pm.png?resize=230%2C150&ssl=1)](http://cdixon.org/2012/07/08/how-bundling-benefits-sellers-and-buyers/)
+> [![[file-png-20261206165308881.png|[file-png-20261206165305298.png|screen-shot-2012-07-05-at-6-24-27-pm]]]]
 > 
 > What price should the cable companies charge to maximize revenues? Note that optimal prices are always somewhere below the buyers’ willingness-to-pay. Otherwise the buyer wouldn’t benefit from the purchase. For simplicity, assume prices are set 10% lower than willingness-to-pay. If ESPN and the History Channel were sold individually, the revenue maximizing price would be $9 ($10 with a 10% discount). Sports lovers would buy ESPN and history lovers would buy the History Channel. The cable company would get $18 in revenue.
 > 
@@ -56,13 +53,13 @@ A consistent theme on Stratechery is that perhaps the most important consequence
 
 The most obvious casualty has been text-based publications, and the reason should be clear: once newspapers and magazines lost their distribution-based monopoly on customer attention [the integration of editorial and advertising fell apart](https://stratechery.com/2015/popping-the-publishing-bubble/). Advertisers could go directly to end users, first via ad networks and increasingly via Google and Facebook exclusively, while end users could avail themselves of any publication on the planet.
 
-[![img_0114](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0114.png?resize=640%2C240&ssl=1)](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0114.png?ssl=1)
+[![[file-png-20261206165308887.png|[file-png-20261206165305305.png|img_0114]]]]
 
 For Google and Facebook, the new integration is users and advertisers, and the new lock-in is attention; it is editorial that has nowhere else to go.
 
 The music industry, meanwhile, has, at least relative to newspapers, come out of the shift to the Internet in relatively good shape; while piracy drove the music labels into the arms of Apple, which unbundled the album into the song, streaming has rewarded the integration of back catalogs and new music with bundle economics: more and more users are willing to pay $10/month for access to everything, significantly increasing the average revenue per customer. The result is an industry that looks remarkably similar to the pre-Internet era:
 
-[![img_0112](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0112.png?resize=640%2C224&ssl=1)](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0112.png?ssl=1)
+[![[file-png-20261206165308893.png|[file-png-20261206165305312.png|img_0112]]]]
 
 Notice how little power Spotify and Apple Music have; neither has a sufficient user base to attract suppliers (artists) based on pure economics, in part because they don’t have access to back catalogs. Unlike newspapers, music labels built an integration that transcends distribution.
 
@@ -131,7 +128,7 @@ What is interesting is that scripted TV is turning out very differently than mus
 
 The shift of both escapism and story-telling away from traditional TV are noteworthy in their own rights; equally important, though, is that they are happening at the same time. Here is what the landscape looks like once TV is broken up into the different “jobs” it has traditionally done for viewers:
 
-[![img_0115](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0115.png?resize=640%2C903&ssl=1)](https://i0.wp.com/stratechery.com/wp-content/uploads/2017/01/IMG_0115.png?ssl=1)
+[![[file-png-20261206165308897.png|[file-png-20261206165305319.png|img_0115]]]]
 
 First, the new winners [have models](https://stratechery.com/2015/aggregation-theory/) that look a lot like the one that destroyed the publishing industry: by owning end users these companies either capture revenue directly (Netflix) or have compelling platforms for advertisers; content producers, meanwhile, are commoditized.
 

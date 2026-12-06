@@ -1,14 +1,10 @@
 ---
 title: "Do Things that Don't Scale"
-date: "2025-02-10T22:13:10+08:00"
-updated: "2013-07-10T22:13:10+08:00"
-tags:
 source: "https://paulgraham.com/ds.html"
-hostname: "paulgraham.com"
-author:
-original_title: "Do Things that Don't Scale"
+published: 2013-07-10T22:13:10
+created: 2025-02-10T22:13:10
 ---
-![Do Things that Don't Scale](https://s.turbifycdn.com/aah/paulgraham/do-things-that-don-t-scale-3.gif)
+![[file-gif-20261206165302156.gif|Do Things that Don't Scale]]
 
 July 2013
 

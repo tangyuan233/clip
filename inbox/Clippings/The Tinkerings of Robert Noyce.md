@@ -2,7 +2,6 @@ author:: Tom Wolfe
 source:: [The Tinkerings of Robert Noyce](https://web.stanford.edu/class/e145/2007_fall/materials/noyce.html?utm_source=convertkit&utm_medium=email&utm_campaign=Friday+Finds+%28Cars%2C+Freud%2C+Jung%2C+Singapore%2C+Silicon+Valley%29%20-%209139842)
 clipped:: [[2022-10-08]]
 
-#source/clippings
 
 ***Esquire Magazine,, December 1983, pp. 346-374.***
 

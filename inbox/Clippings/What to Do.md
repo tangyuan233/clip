@@ -1,12 +1,8 @@
 ---
 title: "What to Do"
 source: "https://paulgraham.com/do.html"
-author:
 published: 2025-03-01
 created: 2025-12-06
-description:
-tags:
-  - "clippings"
 ---
 March 2025  
   
@@ -54,4 +50,4 @@ We could also combine the first two principles, since people are part of the wor
   
 **Thanks** to Trevor Blackwell, Jessica Livingston, and Robert Morris for reading drafts of this.
 
-![Back to Top](https://sep.turbifycdn.com/ay/mobile/i/mobile-back-to-top_2.png)
+![[file-png-20261206165305514.png|Back to Top]]

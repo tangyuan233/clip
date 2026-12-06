@@ -1,12 +1,9 @@
 ---
 title: "Data in the Age of AI"
-date: "2025-01-21T22:07:08+08:00"
-updated: "2023-05-20T23:23:13+08:00"
-tags:
 source: "https://pivotal.substack.com/p/data-in-the-age-of-ai?ref=thediff.co"
-hostname: "pivotal.substack.com"
 author: "Abraham Thomas"
-original_title: "Data in the Age of AI"
+published: 2023-05-20T23:23:13
+created: 2025-01-21T22:07:08
 ---
 How does the sudden explosion in AI affect data and data businesses?  
 人工智能的突然爆发如何影响数据及数据业务？
@@ -34,7 +31,7 @@ Another decade later, I just didn't care. At Quandl, the startup I founded, we s
 What happened? Well, [this](https://ourworldindata.org/grapher/historical-cost-of-computer-memory-and-storage):  
 发生了什么？嗯，是这样的：
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70f1f969-ea85-40e3-b4aa-6235266650bc_3400x2400.jpeg)
+![[file-jpg-20261206165302051.jpg]]
 
 Quantitative changes that result in qualitative changes are always worth watching. Because it wasn't just Quandl that stored all its data; it was everyone. Everyone everywhere, all at once.  
 导致质变的量变总是值得关注的。因为不仅仅是 Quandl 存储了所有数据；而是所有人。无处不在的每个人，同时都在这样做。
@@ -59,7 +56,7 @@ How so?   怎么会这样？
 Consider **advertising**, still the largest economic engine of the internet. Facebook, Reddit, Youtube, Instagram, Tiktok and Twitter all rely on the exact same loop, linking users, content and advertisers:  
 考虑广告，它仍然是互联网最大的经济引擎。Facebook、Reddit、YouTube、Instagram、TikTok 和 Twitter 都依赖于完全相同的循环，将用户、内容和广告商联系在一起：
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0318f3d1-0d47-4c5b-8c9f-4c1f1f9fb70a_1714x1228.jpeg)
+![[file-jpg-20261206165302063.jpg]]
 
 Companies are able to offer users unlimited free storage for photos, videos, blog posts, updates and music; the content attracts more users, who attract advertisers, who subsidize the platform, and the cycle continues. None of this is possible without cheap, plentiful storage.  
 公司能够为用户提供照片、视频、博客文章、更新和音乐的无限免费存储；这些内容吸引了更多用户，用户又吸引了广告商，广告商则补贴平台，如此循环往复。如果没有廉价且充足的存储，这一切都不可能实现。
@@ -67,7 +64,7 @@ Companies are able to offer users unlimited free storage for photos, videos, blo
 Or consider **delivery and logistics**. It's easy to take for granted today, but the operational chops required to power same-day e-commerce, or ride-sharing, or global supply chains, are simply staggering. The famous [Amazon](https://www.samseely.com/posts/the-amazon-flywheel-part-1) and [Uber](https://andrewchen.com/ubers-virtuous-cycle-5-important-reads-about-uber/) flywheels are just special cases of a data learning loop:  
 或者考虑一下交付和物流。如今很容易将其视为理所当然，但支持当日电子商务、拼车或全球供应链所需的运营能力简直令人震惊。著名的亚马逊和优步飞轮只是数据学习循环的特殊案例：
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f5d7f81-7b28-492d-b4c4-ac5951d4de0f_1572x1203.jpeg)
+![[file-jpg-20261206165302078.jpg]]
 
 These flywheels require up-to-date knowledge of customer locations, purchase and travel habits, store inventories and route geographies, driver and car availability, and a whole lot more. Again, none of this is possible without cheap, plentiful data1.  
 这些飞轮需要最新的客户位置、购买和旅行习惯、商店库存和路线地理、司机和车辆可用性等信息，以及更多内容。同样，没有廉价且丰富的数据 1，这一切都不可能实现。
@@ -108,7 +105,7 @@ The original peace dividend was that of the Cold War. Transistors, satellites an
 GPT is *prima facie* a massive productivity boost for software. Technologists talk about the 10x programmer: the genius who can write high-quality code 10 times faster than anybody else. But thanks to GPT, *every* programmer has the potential to be 10x more productive than the baseline from just 2 years ago.  
 GPT 表面上看极大地提升了软件开发的效率。技术专家们常谈论 10 倍程序员：那些能比其他人快 10 倍编写高质量代码的天才。但得益于 GPT，每位程序员都有潜力比两年前的基准效率高出 10 倍。
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49783e90-f421-4731-bd11-1f9f176848c1_600x397.gif)
+![[file-gif-20261206165302105.gif]]
 
 We are about to see the effects.  
 我们即将看到效果。
@@ -224,7 +221,7 @@ Something very similar is happening with the data-software complex. It’s not j
 A possibly lucrative question to ask is, where are the new areas of scarcity? The hardware that powers compute and data is an obvious candidate: as the latter exponentiate, the former cannot keep up. Persistent and recurring chip shortages are a symptom of this; my hypothesis is that this is not a problem of insufficient supply, it’s a problem of literally insatiable demand, driven by the Jevons effect.  
 一个可能带来丰厚回报的问题是，新的稀缺领域在哪里？支撑计算和数据的硬件是一个显而易见的候选者：随着后者呈指数级增长，前者却难以跟上。持续且反复出现的芯片短缺正是这一现象的症状；我的假设是，这并非供应不足的问题，而是由杰文斯效应驱动的、字面意义上无法满足的需求问题。
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feed9bea1-5c03-479d-a1a6-35e0db8b42d4_1176x230.png)
+![[file-jpg-20261206165302144.jpg]]
 
 See [original tweet](https://twitter.com/TheTranscript_/status/1656137426522238977). Druck is talking his book, but NVDA’s stock price doesn’t lie.  
 查看原推文。Druck 在自说自话，但 NVDA 的股价不会说谎。

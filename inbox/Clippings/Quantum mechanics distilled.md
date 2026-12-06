@@ -1,12 +1,9 @@
 ---
 title: "Quantum mechanics distilled"
-date: "2025-01-25T22:39:15+08:00"
-updated: "2025-01-25T22:39:15+08:00"
-tags:
 source: "https://quantum.country/qm"
-hostname: "quantum.country"
 author: "Andy Matuschak"
-original_title: "Quantum mechanics distilled"
+published: 2025-01-25T22:39:15
+created: 2025-01-25T22:39:15
 ---
 > *Quantum mechanics: real black magic calculus.*
 > 
@@ -76,7 +73,7 @@ A point we've glossed over is the use of the term *isolated* in the first postul
 
 In general such non-isolated systems don't have their own quantum state! In fact, we saw an example in the [earlier essay](https://quantum.country/qcvc). Suppose we use the following quantum circuit:
 
-![](https://quantum.country/assets4/generate_entanglement.png)
+![[file-png-20261206165304323.png]]
 
 The output is the state:
 
@@ -162,7 +159,7 @@ X
 $$
  gate, also known as the quantum NOT gate, is an example. Here it is shown in the quantum circuit and matrix representations, as well as the explicit action on states:
 
-![](https://quantum.country/assets4/X_gate.png)
+![[file-png-20261206165304326.png]]
 
 So too is the Hadamard gate, 
 $$
@@ -170,7 +167,7 @@ H
 $$
 :
 
-![](https://quantum.country/assets4/H_gate.png)
+![[file-png-20261206165304336.png]]
 
 And so on, through the controlled-NOT gate, the Toffoli gate, and all the other quantum gates we met earlier.
 
@@ -188,9 +185,9 @@ They're right that memory is only part of understanding. Understanding also invo
 
 At first glance that looks much like earlier cards. But in important ways it's different. When you do review sessions in the future you *won't* see that particular question again. Instead, you'll see variation questions that are similar, but not quite the same. We'll cheat a bit now, and show you two variants that you'll see in future review sessions. We won't ask you to work these out here – in fact, it's probably best if you actively refrain from thinking too hard about these questions! Just take a look, and notice that they're asking you to solve the same kind of very simple problem as in the question above:
 
-![](https://quantum.country/assets4/application_card_1.png)
+![[file-png-20261206165304369.png]]
 
-![](https://quantum.country/assets4/application_card_2.png)
+![[file-png-20261206165304389.png]]
 
 So this is different to the earlier cards, in that we're not asking you to remember the answer to the question. Rather, we're asking you to work out an answer to the question, which is very different. That is, we're asking you to use the understanding that you've gained. Furthermore, it's not just these three variations: you'll be asked a whole sequence of variations.
 
@@ -829,7 +826,7 @@ H
 $$
  to the first qubit in a quantum circuit:
 
-![](https://quantum.country/assets4/H_2qubit.png)
+![[file-png-20261206165304403.png]]
 
 Usually, we think of the Hadamard gate as a 
 $$
@@ -889,7 +886,7 @@ You've now seen quantum mechanics in its entirety! Let's briefly sum up what it 
 
 It does a few things: it tells us what a quantum state is, it tells us where quantum states live (state space), it tells us how they change, both when the system is isolated (unitary dynamics) and when it's measured (measurement operators). And it tells us how the state space of a composite physical system relates to the component systems. The exact details – what state, what state space, what unitary dynamics or measurement operators – need to be figured out case by case. That's additional to the core content of quantum mechanics. Here's that core content in a single diagram:
 
-![](https://quantum.country/assets4/nutshell.png)
+![[file-png-20261206165304412.png]]
 
 All the mathematical ideas are simple. But they're not *a priori* obvious. Still, once the framework has been discovered, it's easy to use. If you're confident you understand all the elements of that diagram, then you're confident you understand quantum mechanics.
 
@@ -937,13 +934,13 @@ In particular, we're going to think about light, and about photons, the elementa
 
 Imagine, for example, that you hold the sunglasses horizontally:
 
-![](https://quantum.country/assets4/sunglasses.png)
+![[file-png-20261206165304418.png]]
 
 The photons that make it through the sunglasses have what is called *horizontal polarization*. Not all photons coming toward the sunglasses have this polarization, which is why not all the photons make it through.
 
 There are other physical properties that can be measured in a similar way. For example, imagine holding the sunglasses at 45 degrees to horizontal:
 
-![](https://quantum.country/assets4/sunglasses_45.png)
+![[file-png-20261206165304424.png]]
 
 The photons that make it through the sunglasses have a polarization at 45 degrees to horizontal. You may wonder: is there any relationship between a photon having a horizontal polarization and having polarization at 45 degrees (or some other angle) to horizontal? The answer is that there is a relationship, but it's a little complicated to get into now: we'll come back to it.
 
@@ -971,7 +968,7 @@ B = -1
 $$
  when it does not. Here's a diagram summarizing the different things we want you to imagine Alice doing. By the way, we haven't put the photon she's measuring into the diagram, but you should imagine it coming into the screen, toward the sunglasses:
 
-![](https://quantum.country/assets4/AlicePolarize.png)
+![[file-png-20261206165304431.png]]
 
 Now, remember what we were saying earlier – about our everyday assumption that objects have objective, intrinsic properties that can be measured. By analogy, you'd expect that a photon intrinsically “knows” whether it has a horizontal polarization or not. And it should also know whether it has a polarization at 45 degrees to horizontal or not.
 
@@ -1045,7 +1042,7 @@ $$
 $$
  degrees to horizontal. Here's a picture summarizing most of what's going on, although it leaves out Eve:
 
-![](https://quantum.country/assets4/BellExpt.png)
+![[file-png-20261206165304436.png]]
 
 To make this all more concrete, let's think about what might happen in a typical instance of the experiment. Over on Alice's side, she decides to measure the 
 $$
